@@ -1,0 +1,20 @@
+{
+  "studio": "Berkeley riso studio (from its color and hex chart)",
+  "note": "Hex values are the studio's own screen approximations of each ink. Density is a percentage: 100 = solid, the chart shows 4 steps per ink. Layers overprint, so two inks can combine into a third color.",
+  "density_steps_on_chart": [100, 75, 50, 25],
+  "inks": [
+    {"id": "black",               "name": "Black",               "hex": "#000000"},
+    {"id": "light-gray",          "name": "Light Gray",          "hex": "#88898A"},
+    {"id": "fluorescent-orange",  "name": "Fluorescent Orange",  "hex": "#FF7477"},
+    {"id": "red",                 "name": "Red",                 "hex": "#FF665E"},
+    {"id": "orange",              "name": "Orange",              "hex": "#FF6C2F"},
+    {"id": "yellow",              "name": "Yellow",              "hex": "#FFE800"},
+    {"id": "fluorescent-pink",    "name": "Fluorescent Pink",    "hex": "#FF48B0"},
+    {"id": "medium-blue",         "name": "Medium Blue",         "hex": "#3255A4"},
+    {"id": "purple",              "name": "Purple",              "hex": "#765BA7"},
+    {"id": "blue",                "name": "Blue",                "hex": "#0078BF"},
+    {"id": "teal",                "name": "Teal",                "hex": "#00838A"},
+    {"id": "green",               "name": "Green",               "hex": "#00A95C"},
+    {"id": "aqua",                "name": "Aqua",                "hex": "#5EC8E5"}
+  ]
+}
