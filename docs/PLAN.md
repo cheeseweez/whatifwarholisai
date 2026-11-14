@@ -18,7 +18,7 @@ The print is stamped with its exact window, for example "What the internet ate, 
 
 ### Step 0. Accounts and keys (Shinyoung, about 1 hour)
 1. Create a private GitHub repo named `what-if-warhol-is-an-ai` on github.com and give Claude the URL to connect this folder to it.
-2. Google Cloud: create a project, enable YouTube Data API v3, create an API key. The free quota is enough.
+2. YouTube Data API key: done, stored in the git-ignored `.env`.
 3. Anthropic API key for the agent.
 4. Resend account for the 6am email (free tier is enough).
 5. Netlify: a new site for this project, separate from the portfolio site.
@@ -34,14 +34,13 @@ The print is stamped with its exact window, for example "What the internet ate, 
 - Every shape is tagged with an ink and a density, for example "upper band: Red 100%".
 - Default colorway: Red 100%, Black 100%, Yellow 60% (gold). 2–4 inks per print.
 
-### Step 3. Trend scout (Claude)
-- For each region (Global, US, Korea): YouTube search for #mukbang uploaded in the last 24 hours, then fetch view counts.
-- Claude reads every title in English and Korean and names the food, for example 불닭볶음면 → Buldak.
-- Three rankings per region:
-  - **Views:** total views of videos about that food.
-  - **Hashtag use:** number of videos that day tagging that food. YouTube does not publish hashtag counts, so this counts videos found, which is an estimate.
-  - **Title mentions:** how many titles name the food.
-- Output: up to 9 short lists, saved with the raw numbers.
+### Step 3. Trend scout (built: `scout/scout.mjs`, run with `npm run scout`)
+- Once a day, for the 24 hours ending at run time.
+- One YouTube search for #mukbang, English-language preferred, top 50 by views (101 quota units of the 10,000 free daily).
+- Videos whose creator declared a non-English language are dropped. Videos with no declared language stay.
+- Claude (Opus 5.5) reads each remaining title and names the food, or none.
+- Foods are ranked by total views. The top 3 become the day's candidates, with a reminder when a food was printed before.
+- Output: `data/scout/YYYY-MM-DD.json`. Background: `docs/variety-scan-2026-11-14.md`.
 
 ### Step 4. Drawing agent (Claude)
 - For each candidate, Claude draws the food as flat vector shapes inside the can's food slot, using only the day's inks.

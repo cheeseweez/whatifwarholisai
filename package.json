@@ -1,0 +1,12 @@
+{
+  "name": "what-if-warhol-is-an-ai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scout": "node scout/scout.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
+    "zod": "^4.6.7"
+  }
+}
