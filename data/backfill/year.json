@@ -1,0 +1,7405 @@
+{
+  "note": "Weekly windows: top 50 English #mukbang videos per week by views, grouped by Pacific publish day. Views are lifetime views at fetch time. Deleted videos are absent.",
+  "from": "2025-11-15",
+  "to": "2026-11-16",
+  "model": "claude-opus-5-5",
+  "builtAt": "2026-11-17T00:08:42.024Z",
+  "days": [
+    {
+      "day": 1,
+      "date": "2025-11-15",
+      "food": "Buldak Noodles",
+      "views": 2015063,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Buldak Mukbang 🔥",
+        "channel": "DoubleBite",
+        "url": "https://www.youtube.com/watch?v=5RZVy9X5Z5o",
+        "views": 2015063
+      },
+      "runnersUp": [
+        {
+          "food": "Spaghetti",
+          "views": 1360364
+        },
+        {
+          "food": "Fried Chicken",
+          "views": 749867
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2025-11-16",
+      "food": "Fried Chicken",
+      "views": 7094518,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "ASMR MUKBANG KFC FRIED CHICKEN & CHEESE CHICKEN BURGER & FRIES & ONION RINGS & CHICKEN NUGGETS!",
+        "channel": "DDM ASMR 땅규",
+        "url": "https://www.youtube.com/watch?v=blL0F5SS2yc",
+        "views": 7094518
+      },
+      "runnersUp": [
+        {
+          "food": "Edible Lip Gloss",
+          "views": 467475
+        },
+        {
+          "food": "Tteokbokki",
+          "views": 339825
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2025-11-17",
+      "food": "Snacks",
+      "views": 2418691,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Weird Snacks from Marshalls 😈🧀 #marshalls #marshallsfinds #mukbang #snackreview #tastetest #snacks",
+        "channel": "Hallie Parrott",
+        "url": "https://www.youtube.com/watch?v=VIeCRjEPfuk",
+        "views": 2418691
+      },
+      "runnersUp": [
+        {
+          "food": "Candy",
+          "views": 1687562
+        },
+        {
+          "food": "Cheeseburger",
+          "views": 1012967
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2025-11-18",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 1,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 5,
+      "date": "2025-11-19",
+      "food": "Churros",
+      "views": 16709973,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Mexican food is sooo good🤤🤤 #food #desserts #churros #mukbang",
+        "channel": "IamfromKorea",
+        "url": "https://www.youtube.com/watch?v=ivytOmJ8AnA",
+        "views": 16709973
+      },
+      "runnersUp": [
+        {
+          "food": "French Fries",
+          "views": 1436033
+        },
+        {
+          "food": "Jjamppong",
+          "views": 714922
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2025-11-20",
+      "food": "Yakisoba",
+      "views": 3123922,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Yakisoba #mukbang #stoneychoi #noodles",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=oR0AUzBW1VU",
+        "views": 3123922
+      },
+      "runnersUp": [
+        {
+          "food": "Mochi Donuts",
+          "views": 2797265
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2025-11-21",
+      "food": "Shawarma",
+      "views": 2758149,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "TRYING THE VIRAL CRISPY SHAWARMA #food #eating #shorts",
+        "channel": "galvsfood",
+        "url": "https://www.youtube.com/watch?v=VBRKwmCsoTs",
+        "views": 2758149
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 2400151
+        },
+        {
+          "food": "Onion Boil",
+          "views": 2337110
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2025-11-22",
+      "food": "Buldak Noodles",
+      "views": 10651989,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "The Best Buldak Mac n Cheese Recipe #asmrfood #mukbang",
+        "channel": "Hailey Kim",
+        "url": "https://www.youtube.com/watch?v=NoLQE8R3yPw",
+        "views": 10651989
+      },
+      "runnersUp": [
+        {
+          "food": "Snack Plate",
+          "views": 6361767
+        },
+        {
+          "food": "Water",
+          "views": 3758360
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2025-11-23",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 0,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 10,
+      "date": "2025-11-24",
+      "food": "Durian",
+      "views": 77,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Healthy fruit Dorian #dorian #fruit #mukbang",
+        "channel": "pinoy weld channel",
+        "url": "https://www.youtube.com/watch?v=eKND6g6yfcU",
+        "views": 77
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 11,
+      "date": "2025-11-25",
+      "food": "Mutton",
+      "views": 2529850,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Eating At Every Viral Mutton Spots at Odisha!!!",
+        "channel": "The Indian Mukbanger",
+        "url": "https://www.youtube.com/watch?v=vts0eiwORRc",
+        "views": 2529850
+      },
+      "runnersUp": [
+        {
+          "food": "Pastry",
+          "views": 1416385
+        },
+        {
+          "food": "Cake",
+          "views": 1414536
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "date": "2025-11-26",
+      "food": "Pastry",
+      "views": 14516291,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "200$ Viral Crunchy Pastry  #asmr #mukbang #pastry #crunchy #foodreview #dessert",
+        "channel": "BaklaEats",
+        "url": "https://www.youtube.com/watch?v=HH32ck8j9rg",
+        "views": 14516291
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 1441575
+        },
+        {
+          "food": "Seafood Boil",
+          "views": 797113
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "date": "2025-11-27",
+      "food": "Desserts",
+      "views": 1240178,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "ASMR MUKBANG, Stranger Things, Eleven, Demogorgon, Edible Vecna Clock, Black Jelly JubJub, Oreos 먹방",
+        "channel": "HunniBee ASMR",
+        "url": "https://www.youtube.com/watch?v=_ZmR_Btq_8Y",
+        "views": 1240178
+      },
+      "runnersUp": [
+        {
+          "food": "Steak",
+          "views": 596
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "date": "2025-11-28",
+      "food": "Shawarma",
+      "views": 2568001,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "BEST SHAWARMA IN LA?🌆",
+        "channel": "janemukbangs",
+        "url": "https://www.youtube.com/watch?v=MG-MrcMkFGA",
+        "views": 2568001
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 15,
+      "date": "2025-11-29",
+      "food": "Gimbap",
+      "views": 13560941,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Gimbap #mukbang  #challenge #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=_n0f7cMvZWc",
+        "views": 13560941
+      },
+      "runnersUp": [
+        {
+          "food": "Cereal",
+          "views": 1186667
+        },
+        {
+          "food": "Beef Hooves",
+          "views": 18
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "date": "2025-11-30",
+      "food": "Fried Chicken",
+      "views": 2997414,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Finally tried Bojangles for the first time! #foodreview #mukbang",
+        "channel": "Kevin Noparvar",
+        "url": "https://www.youtube.com/watch?v=rtU_nszxGsE",
+        "views": 2997414
+      },
+      "runnersUp": [
+        {
+          "food": "Momos",
+          "views": 2073171
+        },
+        {
+          "food": "Dongpo Pork",
+          "views": 1672877
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "date": "2025-12-01",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 1,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 18,
+      "date": "2025-12-02",
+      "food": "Burrito",
+      "views": 3827031,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "GIANT Chipotle Burrito + Wingstop ranch?! #asmr #mukbang",
+        "channel": "MagicMikeyEats",
+        "url": "https://www.youtube.com/watch?v=HPIL8H97E5I",
+        "views": 3827031
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 19,
+      "date": "2025-12-03",
+      "food": "Sausage Stew",
+      "views": 2061798,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Real Mukbang:) So Delicious Korean Spicy Sausage Stew ☆ Ramyun, Recipe",
+        "channel": "[햄지]Hamzy",
+        "url": "https://www.youtube.com/watch?v=eo6-rI4nlaM",
+        "views": 2061798
+      },
+      "runnersUp": [
+        {
+          "food": "Cod Roe",
+          "views": 1068998
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "date": "2025-12-04",
+      "food": "Buldak Noodles",
+      "views": 92645970,
+      "videoCount": 2,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Crazy Buldak Challenge 🔥",
+        "channel": "DoubleBite",
+        "url": "https://www.youtube.com/watch?v=r6uZGPB9TiY",
+        "views": 74768386
+      },
+      "runnersUp": [
+        {
+          "food": "Scallops",
+          "views": 13095338
+        },
+        {
+          "food": "Pork",
+          "views": 948428
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "date": "2025-12-05",
+      "food": "Buldak Noodles",
+      "views": 15252691,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "ASMR Mukbang | Yue the Pomeranian Eating Ramen Buldak and Korean Chicken",
+        "channel": "Yue Pom",
+        "url": "https://www.youtube.com/watch?v=vSIi9BwlQV4",
+        "views": 15252691
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 22,
+      "date": "2025-12-06",
+      "food": "Tteokbokki",
+      "views": 9817188,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "10x spicy tteokbokki and mochi corn dog race! #food #eating #mukbang #challenge",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=ffN8RXeH_KA",
+        "views": 9817188
+      },
+      "runnersUp": [
+        {
+          "food": "Eggs",
+          "views": 4321522
+        },
+        {
+          "food": "Sushi",
+          "views": 731367
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "date": "2025-12-07",
+      "food": "Toast",
+      "views": 23932487,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Dollar Toast Challenge 💵",
+        "channel": "DoubleBite",
+        "url": "https://www.youtube.com/watch?v=hQHJvNqLCXw",
+        "views": 23932487
+      },
+      "runnersUp": [
+        {
+          "food": "Chocolate",
+          "views": 2514770
+        },
+        {
+          "food": "Pork Ribs",
+          "views": 1254493
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "date": "2025-12-08",
+      "food": "Pork Belly",
+      "views": 574889,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "SPICY FOOD||Braised Pork Belly, Fried Chili & White Rice * MUKBANG SOUNDS *",
+        "channel": "ZCM ASMR",
+        "url": "https://www.youtube.com/watch?v=uDMOGkjLCvQ",
+        "views": 574889
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 25,
+      "date": "2025-12-09",
+      "food": "Sausage",
+      "views": 9625533,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Sausage #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=dMNayvbsfAU",
+        "views": 9625533
+      },
+      "runnersUp": [
+        {
+          "food": "Daal",
+          "views": 1962979
+        },
+        {
+          "food": "Indian Sweets",
+          "views": 564483
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "date": "2025-12-10",
+      "food": "Oreos",
+      "views": 21517786,
+      "videoCount": 1,
+      "videosThatDay": 8,
+      "topVideo": {
+        "title": "Trying the most expensive labubus with Dubai chocolate Oreos #food #eating #mukbang #labubu",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=0e5yqu_fhaY",
+        "views": 21517786
+      },
+      "runnersUp": [
+        {
+          "food": "Banana",
+          "views": 8931886
+        },
+        {
+          "food": "Exotic Fruits",
+          "views": 4039957
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "date": "2025-12-11",
+      "food": "Strawberries",
+      "views": 1362262,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "There are actually so many bugs inside strawberries😨 #funny #mukbang",
+        "channel": "FatSongsong and ThinErmao",
+        "url": "https://www.youtube.com/watch?v=XiK_BM1F9tI",
+        "views": 1362262
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 28,
+      "date": "2025-12-12",
+      "food": "Ramen",
+      "views": 869768,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "ASMR Miso-Kin Ramen 【Mukbang/ Eating Sounds】【English subtitles】",
+        "channel": "MIYU ASMR",
+        "url": "https://www.youtube.com/watch?v=hRAjgA_5wA8",
+        "views": 869768
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 29,
+      "date": "2025-12-13",
+      "food": "Pork",
+      "views": 1908464,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Perfectly cooked pork with basmati rice // big bites // Naga eating show.",
+        "channel": "Kents vlog",
+        "url": "https://www.youtube.com/watch?v=8oyhXOlsKsI",
+        "views": 1908464
+      },
+      "runnersUp": [
+        {
+          "food": "Microwave Meals",
+          "views": 1418271
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "date": "2025-12-14",
+      "food": "Tteokbokki",
+      "views": 9218902,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "ASMR Mukbang Korean Food Spicy Noodles and Cheesy Tteokbokki Oren Family Sprunki",
+        "channel": "Rumi Melody",
+        "url": "https://www.youtube.com/watch?v=-VOekEbPWOs",
+        "views": 9218902
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 6056970
+        },
+        {
+          "food": "Korean BBQ",
+          "views": 1767877
+        }
+      ]
+    },
+    {
+      "day": 31,
+      "date": "2025-12-15",
+      "food": "Buldak Noodles",
+      "views": 15188133,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Buldak Level Challenge🌶️🔥#Mukbang #FoodChallenge",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=t5uWo5WNmdg",
+        "views": 15188133
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 32,
+      "date": "2025-12-16",
+      "food": "Tteokbokki",
+      "views": 9467174,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "When Asian mom lets you eat only one cup of tteokbokki… #food #eating #mukbang #cooking",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=OPc6PTS9enE",
+        "views": 9467174
+      },
+      "runnersUp": [
+        {
+          "food": "Oreos",
+          "views": 6337682
+        },
+        {
+          "food": "Strawberries",
+          "views": 4894046
+        }
+      ]
+    },
+    {
+      "day": 33,
+      "date": "2025-12-17",
+      "food": "Ramen",
+      "views": 4767196,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Real Mukbang:) Full-topping Instant Ramen & Keto Kimbap (ft. Kimchi) ☆ Half-diet success(?)",
+        "channel": "[햄지]Hamzy",
+        "url": "https://www.youtube.com/watch?v=ao22uAbIE_o",
+        "views": 4767196
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 34,
+      "date": "2025-12-18",
+      "food": "Desserts",
+      "views": 17964058,
+      "videoCount": 2,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "BEAUTIFUL DESSERTS MUKBANG🎅",
+        "channel": "janemukbangs",
+        "url": "https://www.youtube.com/watch?v=yjSqvEu_vZ0",
+        "views": 9500785
+      },
+      "runnersUp": [
+        {
+          "food": "Enoki Mushrooms",
+          "views": 5868281
+        },
+        {
+          "food": "Cheeseburger",
+          "views": 912522
+        }
+      ]
+    },
+    {
+      "day": 35,
+      "date": "2025-12-19",
+      "food": "Fried Bread",
+      "views": 929757,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "ASMR Japanese Sugar-Coated Fried Bread 【Mukbang/ Eating Sounds】【English subtitles】",
+        "channel": "MIYU ASMR",
+        "url": "https://www.youtube.com/watch?v=EW3m0HF7oJY",
+        "views": 929757
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 36,
+      "date": "2025-12-20",
+      "food": "Rice Balls",
+      "views": 46704933,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "$1 vs $1000 Rice Ball Mukbang 🍙",
+        "channel": "DoubleBite",
+        "url": "https://www.youtube.com/watch?v=HVYYOze2tq4",
+        "views": 46704933
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 37,
+      "date": "2025-12-21",
+      "food": "Sushi",
+      "views": 15670774,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Karis qaynonam bilan 🍱🍣MUKBANG🤤",
+        "channel": "elnara_ruzieva",
+        "url": "https://www.youtube.com/watch?v=5oZAH7b27Ws",
+        "views": 15670774
+      },
+      "runnersUp": [
+        {
+          "food": "Enoki Mushrooms",
+          "views": 13689599
+        },
+        {
+          "food": "Chicken Wings",
+          "views": 4084326
+        }
+      ]
+    },
+    {
+      "day": 38,
+      "date": "2025-12-22",
+      "food": "Tteokbokki",
+      "views": 1379604,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "ASMR Mukbang | OREN Korean Food: Spicy Noodles, Cheese Tteokboki | Incredibox Sprunki Animation",
+        "channel": "Happy Meow",
+        "url": "https://www.youtube.com/watch?v=CWzqMVG9alQ",
+        "views": 1379604
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 39,
+      "date": "2025-12-23",
+      "food": "Snow Crab",
+      "views": 4815670,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Jumbo Snow Crab & 🦀 Soup dumplings #mukbang #seafood",
+        "channel": "Kie Eats",
+        "url": "https://www.youtube.com/watch?v=_L2v9kyWspk",
+        "views": 4815670
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 1529230
+        }
+      ]
+    },
+    {
+      "day": 40,
+      "date": "2025-12-24",
+      "food": "Cookies",
+      "views": 7810981,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Let’s eat some cookies… #food #eating #mukbang #cookies",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=TbvXhUKhcZU",
+        "views": 7810981
+      },
+      "runnersUp": [
+        {
+          "food": "Chocolate Marshmallows",
+          "views": 2678656
+        }
+      ]
+    },
+    {
+      "day": 41,
+      "date": "2025-12-25",
+      "food": "Tteokbokki",
+      "views": 1021571,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Creamy Cheesy ROSE Tteokbokki ASMR Mukbang Compilation 🧀",
+        "channel": "SP7SAM",
+        "url": "https://www.youtube.com/watch?v=vnNWJzELtvc",
+        "views": 1021571
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 42,
+      "date": "2025-12-26",
+      "food": "Matcha",
+      "views": 109836680,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "MINUM SERBA MATCHA 🍵",
+        "channel": "Santapers Shorts",
+        "url": "https://www.youtube.com/watch?v=j3TQfE9bO-o",
+        "views": 109836680
+      },
+      "runnersUp": [
+        {
+          "food": "Snacks",
+          "views": 1965170
+        },
+        {
+          "food": "Sushi",
+          "views": 904015
+        }
+      ]
+    },
+    {
+      "day": 43,
+      "date": "2025-12-27",
+      "food": "Ramen",
+      "views": 1879219,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "KPOP DEMON HUNTERS - HUNTRIX MUKBANG FOOD PLANE SCENE | IN REAL LIFE | LIVE ACTION REMAKE | RAMEN",
+        "channel": "Le Gianna",
+        "url": "https://www.youtube.com/watch?v=t42cRyiuA1Q",
+        "views": 1879219
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 44,
+      "date": "2025-12-28",
+      "food": "Snacks",
+      "views": 3007806,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Trying snacks from the Amish market 😌🌾🐴 #tastetest #snackhaul #mukbang #amish #mukbang",
+        "channel": "Hallie Parrott",
+        "url": "https://www.youtube.com/watch?v=trzf6BgaAQY",
+        "views": 3007806
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 45,
+      "date": "2025-12-29",
+      "food": "Spicy Stir-Fried Pork",
+      "views": 5114239,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Real Mukbang:) Korean Soul Food Home Meal ☆ Spicy Stir-fried Pork, Mini Pork Cutlet, Vegetable Wrap",
+        "channel": "[햄지]Hamzy",
+        "url": "https://www.youtube.com/watch?v=Bd6o9eSyYNE",
+        "views": 5114239
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 46,
+      "date": "2025-12-30",
+      "food": "Birria Tacos",
+      "views": 2443426,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Birria tacos",
+        "channel": "Alivia Donai ",
+        "url": "https://www.youtube.com/watch?v=paBLG8glSeg",
+        "views": 2443426
+      },
+      "runnersUp": [
+        {
+          "food": "Pork Belly Curry",
+          "views": 1339363
+        }
+      ]
+    },
+    {
+      "day": 47,
+      "date": "2025-12-31",
+      "food": "Desserts",
+      "views": 28572058,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Wedding dessert in Korea🇰🇷 #mukbang #dessert #korean #korea #seoul #foodie #yummy #food",
+        "channel": "Hankooktasty",
+        "url": "https://www.youtube.com/watch?v=X8grSjvEoCY",
+        "views": 28572058
+      },
+      "runnersUp": [
+        {
+          "food": "Burrito",
+          "views": 2504538
+        },
+        {
+          "food": "Convenience Store Food",
+          "views": 921889
+        }
+      ]
+    },
+    {
+      "day": 48,
+      "date": "2026-01-01",
+      "food": "Candy",
+      "views": 10512493,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Trying the most expensive Swedish candy… #food #eating #mukbang #candy #asmr",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=nl250VYUlHw",
+        "views": 10512493
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 49,
+      "date": "2026-01-02",
+      "food": "Yakult",
+      "views": 83348512,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "MAKAN BERBAGAI JENIS YAKULT",
+        "channel": "Santapers Shorts",
+        "url": "https://www.youtube.com/watch?v=AGbiJdXekW0",
+        "views": 83348512
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 1994714
+        }
+      ]
+    },
+    {
+      "day": 50,
+      "date": "2026-01-03",
+      "food": "Fried Chicken",
+      "views": 13443272,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Kfc fried chicken #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=gMBh51d0css",
+        "views": 13443272
+      },
+      "runnersUp": [
+        {
+          "food": "Frozen Milk",
+          "views": 8983010
+        },
+        {
+          "food": "Camel Meat",
+          "views": 904012
+        }
+      ]
+    },
+    {
+      "day": 51,
+      "date": "2026-01-04",
+      "food": "Sausage",
+      "views": 31156517,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Kielbasa sausage #mukbang #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=xoVPu2vXX1Q",
+        "views": 31156517
+      },
+      "runnersUp": [
+        {
+          "food": "Corn Dogs",
+          "views": 10185249
+        },
+        {
+          "food": "Korean Food",
+          "views": 1339176
+        }
+      ]
+    },
+    {
+      "day": 52,
+      "date": "2026-01-05",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 1,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 53,
+      "date": "2026-01-06",
+      "food": "Soup Dumplings",
+      "views": 3837609,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "trying the viral onion cup soup dumplings by courtney cook! 🧅🥟 #soupdumplings #dumplings #mukbang",
+        "channel": "cocoeatz",
+        "url": "https://www.youtube.com/watch?v=xvobfXNmDl8",
+        "views": 3837609
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 54,
+      "date": "2026-01-07",
+      "food": "Cookies",
+      "views": 439866,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "ASMR Bourbon Petit Cookies🍪【Mukbang/ Eating Sounds】【English subtitles】",
+        "channel": "MIYU ASMR",
+        "url": "https://www.youtube.com/watch?v=XHaCweyv898",
+        "views": 439866
+      },
+      "runnersUp": [
+        {
+          "food": "Cinnamon Rolls",
+          "views": 234220
+        }
+      ]
+    },
+    {
+      "day": 55,
+      "date": "2026-01-08",
+      "food": "Desserts",
+      "views": 23588018,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Dessert day in Korea🇰🇷 #dessert #mukbang #korean #korea #foodie #yummy #seoul #food #cake",
+        "channel": "Hankooktasty",
+        "url": "https://www.youtube.com/watch?v=ZXNXxDjfCy0",
+        "views": 23588018
+      },
+      "runnersUp": [
+        {
+          "food": "McDonald's",
+          "views": 6776825
+        },
+        {
+          "food": "Cheese",
+          "views": 2340819
+        }
+      ]
+    },
+    {
+      "day": 56,
+      "date": "2026-01-09",
+      "food": "Negitoro Rice Bowl",
+      "views": 740418,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "ASMR Negitoro Rice Bowl 【Mukbang/ Eating Sounds】【English subtitles】",
+        "channel": "MIYU ASMR",
+        "url": "https://www.youtube.com/watch?v=B7O5LL-Yy7k",
+        "views": 740418
+      },
+      "runnersUp": [
+        {
+          "food": "Frozen Meals",
+          "views": 460458
+        },
+        {
+          "food": "Chipotle",
+          "views": 1648
+        }
+      ]
+    },
+    {
+      "day": 57,
+      "date": "2026-01-10",
+      "food": "Lechon",
+      "views": 957072,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "First Butok Batok Mukbang 2026 Lechon, Spicy Balut, Chicken Inasal, Ihaw ihaw street food Mukbang",
+        "channel": "Sino si Richard",
+        "url": "https://www.youtube.com/watch?v=eP3PcQy3oRI",
+        "views": 957072
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 58,
+      "date": "2026-01-11",
+      "food": "Burgers",
+      "views": 12588304,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "McDonald’s vs Wendy’s race eating challenge… #food #eating #mukbang #mcdonalds #burger",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=EpnbdjxwWWs",
+        "views": 12588304
+      },
+      "runnersUp": [
+        {
+          "food": "Korean Food",
+          "views": 6764924
+        },
+        {
+          "food": "Pastries",
+          "views": 6121478
+        }
+      ]
+    },
+    {
+      "day": 59,
+      "date": "2026-01-12",
+      "food": "Dragon Fruit",
+      "views": 2208433,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Trying the most expensive dragon fruits in the world… #food #eating #mukbang #fruit #dragonfruit",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=k82P3G_ANUA",
+        "views": 2208433
+      },
+      "runnersUp": [
+        {
+          "food": "Butter",
+          "views": 2080843
+        },
+        {
+          "food": "Black Bean Noodles",
+          "views": 954944
+        }
+      ]
+    },
+    {
+      "day": 60,
+      "date": "2026-01-13",
+      "food": "Korean Fried Chicken",
+      "views": 11694469,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Korean Fried chicken #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=5rGmGnSb9aQ",
+        "views": 11694469
+      },
+      "runnersUp": [
+        {
+          "food": "Mexican Food",
+          "views": 2044445
+        }
+      ]
+    },
+    {
+      "day": 61,
+      "date": "2026-01-14",
+      "food": "Chocolate",
+      "views": 10986276,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Trying the most expensive giant chocolates… #food #eating #mukbang",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=X6zORP8CB2E",
+        "views": 10986276
+      },
+      "runnersUp": [
+        {
+          "food": "Hot Sauce",
+          "views": 3429871
+        },
+        {
+          "food": "Steak",
+          "views": 867652
+        }
+      ]
+    },
+    {
+      "day": 62,
+      "date": "2026-01-15",
+      "food": "Buldak Noodles",
+      "views": 30524531,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Buldak #mukbang #challenge #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=YivH9fY9pfs",
+        "views": 30524531
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 63,
+      "date": "2026-01-16",
+      "food": "Sushi",
+      "views": 2221734,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Eating sushi from Don Quijote Hawaii",
+        "channel": "Ashley Yi",
+        "url": "https://www.youtube.com/watch?v=V2NUo4hWdYU",
+        "views": 2221734
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 64,
+      "date": "2026-01-17",
+      "food": "Mac and Cheese",
+      "views": 12856652,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "David with his new loaded buffalo Mac and buffalo sauce ​⁠@DavesHotChickenOfficial #shorts",
+        "channel": "Derek",
+        "url": "https://www.youtube.com/watch?v=G72XYrNilrc",
+        "views": 12856652
+      },
+      "runnersUp": [
+        {
+          "food": "Dumplings",
+          "views": 8142357
+        }
+      ]
+    },
+    {
+      "day": 65,
+      "date": "2026-01-18",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 2,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 66,
+      "date": "2026-01-19",
+      "food": "Chicken Adobo",
+      "views": 43264077,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Is CHICKEN ADOBO in the Philippines really good??🤤🤤 #food #mukbang #foodreview #chicken #adobo",
+        "channel": "IamfromKorea",
+        "url": "https://www.youtube.com/watch?v=8pJrJAzac8s",
+        "views": 43264077
+      },
+      "runnersUp": [
+        {
+          "food": "Goat Head Curry",
+          "views": 2084294
+        }
+      ]
+    },
+    {
+      "day": 67,
+      "date": "2026-01-20",
+      "food": "Gummies",
+      "views": 8729260,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "ASMR RAINBOW BURGER GUMMY KUROMI CHOCOLATE DICE CANDY EDIBLE HAIR JELLY 무지개 햄버거 쿠로미 초콜릿 주사위 MUKBANG",
+        "channel": "Hongyu ASMR 홍유",
+        "url": "https://www.youtube.com/watch?v=h7DrzVNMSN8",
+        "views": 8729260
+      },
+      "runnersUp": [
+        {
+          "food": "Fries",
+          "views": 1587587
+        },
+        {
+          "food": "Beef Intestines",
+          "views": 1256490
+        }
+      ]
+    },
+    {
+      "day": 68,
+      "date": "2026-01-21",
+      "food": "Buldak Noodles",
+      "views": 3395660,
+      "videoCount": 2,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Wingstop Carbonara Buldak Big Backtivities!",
+        "channel": "Koreanosh",
+        "url": "https://www.youtube.com/watch?v=djS2o_dbgVA",
+        "views": 1905324
+      },
+      "runnersUp": [
+        {
+          "food": "Beef Intestines",
+          "views": 1472256
+        }
+      ]
+    },
+    {
+      "day": 69,
+      "date": "2026-01-22",
+      "food": "Buldak Noodles",
+      "views": 49541376,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Insane Buldak Challenge 🔥",
+        "channel": "DoubleBite",
+        "url": "https://www.youtube.com/watch?v=6jBicTs4rO0",
+        "views": 49541376
+      },
+      "runnersUp": [
+        {
+          "food": "Corn Dogs",
+          "views": 29230242
+        },
+        {
+          "food": "Kimchi",
+          "views": 17555358
+        }
+      ]
+    },
+    {
+      "day": 70,
+      "date": "2026-01-23",
+      "food": "Hot Chicken",
+      "views": 3117116,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Dave’s Hot Chicken 🐔 🥵 #mukbang #asmr #eating",
+        "channel": "Kie Eats",
+        "url": "https://www.youtube.com/watch?v=VRTFGdwnUKA",
+        "views": 3117116
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 71,
+      "date": "2026-01-24",
+      "food": "Pastries",
+      "views": 5955284,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "EXPENSIVE CRUNCHY PASTRIES 🍔🍎🥭#pastries #crunchy #asmr #mukbang #mukbangeatingshow foodie",
+        "channel": "BaklaEats",
+        "url": "https://www.youtube.com/watch?v=fQ1q7MbGuVI",
+        "views": 5955284
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 72,
+      "date": "2026-01-25",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 0,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 73,
+      "date": "2026-01-26",
+      "food": "Chicken Nuggets",
+      "views": 2132732,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Who Has The Best Fast Food Chicken Nuggets? #shorts #food #mukbang",
+        "channel": "IanJackedEats",
+        "url": "https://www.youtube.com/watch?v=t7SU-8vD-fk",
+        "views": 2132732
+      },
+      "runnersUp": [
+        {
+          "food": "Beef Intestines",
+          "views": 959628
+        }
+      ]
+    },
+    {
+      "day": 74,
+      "date": "2026-01-27",
+      "food": "Noodles",
+      "views": 43861545,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "ASMR Mukbang Noodles With Fish Balls & Sausage Emoji Food Challenge #food #shorts #asmr",
+        "channel": "TUNAUAN68",
+        "url": "https://www.youtube.com/watch?v=bVrIWdOZK2Y",
+        "views": 43861545
+      },
+      "runnersUp": [
+        {
+          "food": "Dubai Chocolate",
+          "views": 686313
+        }
+      ]
+    },
+    {
+      "day": 75,
+      "date": "2026-01-28",
+      "food": "Steak",
+      "views": 6076511,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "USA vs the Way We Eat Steak 🥩",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=pXcwqwek7m0",
+        "views": 6076511
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 76,
+      "date": "2026-01-29",
+      "food": "Sausage",
+      "views": 9850335,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Giant Sausage #mukbang #challenge #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=mjIK_GmgC9o",
+        "views": 9850335
+      },
+      "runnersUp": [
+        {
+          "food": "Chicken Wings",
+          "views": 1841640
+        },
+        {
+          "food": "Buldak Noodles",
+          "views": 762611
+        }
+      ]
+    },
+    {
+      "day": 77,
+      "date": "2026-01-30",
+      "food": "Chili's Triple Dipper",
+      "views": 1300594,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Trying Chilis Triple Dipper",
+        "channel": "Jshock",
+        "url": "https://www.youtube.com/watch?v=JDjCMJMBTWA",
+        "views": 1300594
+      },
+      "runnersUp": [
+        {
+          "food": "Salmon Rice Bowl",
+          "views": 890943
+        }
+      ]
+    },
+    {
+      "day": 78,
+      "date": "2026-01-31",
+      "food": "Korean Food",
+      "views": 5622013,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Korean home meal #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=yeo2kyicygU",
+        "views": 5622013
+      },
+      "runnersUp": [
+        {
+          "food": "Vegetables",
+          "views": 2194501
+        },
+        {
+          "food": "Hot Dogs",
+          "views": 2175387
+        }
+      ]
+    },
+    {
+      "day": 79,
+      "date": "2026-02-01",
+      "food": "Ice Cream",
+      "views": 7074000,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "ASMR OREO, MAGNUM, SNICKERS, KINDER, CHUPA CHUPS, TOBLERONE CHOCOLATE ICE CREAM MUKBANG",
+        "channel": "McBang ASMR",
+        "url": "https://www.youtube.com/watch?v=ig5X3s2gFyE",
+        "views": 7074000
+      },
+      "runnersUp": [
+        {
+          "food": "Sea Grapes",
+          "views": 4451603
+        },
+        {
+          "food": "Sweet Potatoes",
+          "views": 1384310
+        }
+      ]
+    },
+    {
+      "day": 80,
+      "date": "2026-02-02",
+      "food": "Seafood Boil",
+      "views": 5908595,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "SEAFOOD BOIL BY BLUEFACE😂 #shorts",
+        "channel": "Cian",
+        "url": "https://www.youtube.com/watch?v=8NzEcYTSGFk",
+        "views": 5908595
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 81,
+      "date": "2026-02-03",
+      "food": "Desserts",
+      "views": 50436042,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Diabetes day in Korea🇰🇷 #dessert #mukbang #seoul #korea #korean",
+        "channel": "Hankooktasty",
+        "url": "https://www.youtube.com/watch?v=kiJW76YBnPE",
+        "views": 50436042
+      },
+      "runnersUp": [
+        {
+          "food": "Ice Cream",
+          "views": 870676
+        }
+      ]
+    },
+    {
+      "day": 82,
+      "date": "2026-02-04",
+      "food": "Chinese Food",
+      "views": 31100339,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "cooking amazing Chinese family dinner food #eat #mukbang #chinesefood #cooking #familydinner",
+        "channel": "chenmeo",
+        "url": "https://www.youtube.com/watch?v=RWBa3L7DLj4",
+        "views": 31100339
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 7282230
+        },
+        {
+          "food": "Fried Chicken",
+          "views": 1800664
+        }
+      ]
+    },
+    {
+      "day": 83,
+      "date": "2026-02-05",
+      "food": "Cheese Balls",
+      "views": 3489619,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Cheese ball #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=eQBFIA7Q3XU",
+        "views": 3489619
+      },
+      "runnersUp": [
+        {
+          "food": "Fufu and Egusi Soup",
+          "views": 2066250
+        },
+        {
+          "food": "Cereal",
+          "views": 1008614
+        }
+      ]
+    },
+    {
+      "day": 84,
+      "date": "2026-02-06",
+      "food": "Korean Food",
+      "views": 19324918,
+      "videoCount": 1,
+      "videosThatDay": 8,
+      "topVideo": {
+        "title": "Local lunch in Korea🇰🇷 #mukbang #korean #korea #seoul #foodie #yummy",
+        "channel": "Hankooktasty",
+        "url": "https://www.youtube.com/watch?v=KTtkja1Ce9A",
+        "views": 19324918
+      },
+      "runnersUp": [
+        {
+          "food": "Ramen",
+          "views": 7400920
+        },
+        {
+          "food": "Sushi Burrito",
+          "views": 6257597
+        }
+      ]
+    },
+    {
+      "day": 85,
+      "date": "2026-02-07",
+      "food": "Buldak Noodles",
+      "views": 27103517,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Buldak carbonara #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=xUPdQvbSUNg",
+        "views": 27103517
+      },
+      "runnersUp": [
+        {
+          "food": "Indian Food",
+          "views": 10180662
+        },
+        {
+          "food": "Soup Dumplings",
+          "views": 1083677
+        }
+      ]
+    },
+    {
+      "day": 86,
+      "date": "2026-02-08",
+      "food": "Gummies",
+      "views": 17939538,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "What?! 😳 Juicy drop pop candy jelly gummy asmr food mukbang",
+        "channel": "Im dotori",
+        "url": "https://www.youtube.com/watch?v=ZtHj7qNd1jw",
+        "views": 17939538
+      },
+      "runnersUp": [
+        {
+          "food": "Pastries",
+          "views": 4739895
+        },
+        {
+          "food": "Sea Grapes",
+          "views": 1617305
+        }
+      ]
+    },
+    {
+      "day": 87,
+      "date": "2026-02-09",
+      "food": "Hawaiian BBQ",
+      "views": 5524006,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Hawaiian BBQ Shocked Me😳 #shorts",
+        "channel": "Cian",
+        "url": "https://www.youtube.com/watch?v=QiDwWQvl1l0",
+        "views": 5524006
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 4000337
+        },
+        {
+          "food": "Biryani",
+          "views": 3585895
+        }
+      ]
+    },
+    {
+      "day": 88,
+      "date": "2026-02-10",
+      "food": "Sausage",
+      "views": 13232954,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Sausage❤️ #mukbang #eating #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=RCKRLjqBaO4",
+        "views": 13232954
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 1130412
+        }
+      ]
+    },
+    {
+      "day": 89,
+      "date": "2026-02-11",
+      "food": "Ramen",
+      "views": 6809746,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Turbulence ramen mukbang lol  I tried to out eat the plane ticket #turbulance #ramenmukbang",
+        "channel": "Jiny Maeng",
+        "url": "https://www.youtube.com/watch?v=TrCE8Do1-Os",
+        "views": 6809746
+      },
+      "runnersUp": [
+        {
+          "food": "Korean Rice Cakes",
+          "views": 1419457
+        }
+      ]
+    },
+    {
+      "day": 90,
+      "date": "2026-02-12",
+      "food": "Buldak Noodles",
+      "views": 40046840,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "🌶️Buldak crazy challenge 😈🔥",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=PhhINZgQZxc",
+        "views": 40046840
+      },
+      "runnersUp": [
+        {
+          "food": "Mushrooms",
+          "views": 27088868
+        },
+        {
+          "food": "Chocolate",
+          "views": 1677028
+        }
+      ]
+    },
+    {
+      "day": 91,
+      "date": "2026-02-13",
+      "food": "Buldak Noodles",
+      "views": 30202568,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "The Best Creamy Buldak Carbonara Recipe #asmrfood #mukbang #valentine",
+        "channel": "Hailey Kim",
+        "url": "https://www.youtube.com/watch?v=9UL59S6-YYo",
+        "views": 30202568
+      },
+      "runnersUp": [
+        {
+          "food": "Sour Candy",
+          "views": 12287272
+        },
+        {
+          "food": "Pastries",
+          "views": 2993204
+        }
+      ]
+    },
+    {
+      "day": 92,
+      "date": "2026-02-14",
+      "food": "Ice Cream",
+      "views": 4535515,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "ASMR ICE CREAM ZOOTOPIA 이노냥 재열 다양한 주토피아 블루 핑크 아이스크림 젤리 먹방 DESSERTS JELLY CANDY MUKBANG EATING SOUNDS",
+        "channel": "JaeYeol ASMR 재열",
+        "url": "https://www.youtube.com/watch?v=CfudLXjnkns",
+        "views": 4535515
+      },
+      "runnersUp": [
+        {
+          "food": "Filipino Food",
+          "views": 2380537
+        },
+        {
+          "food": "Pizza",
+          "views": 1861999
+        }
+      ]
+    },
+    {
+      "day": 93,
+      "date": "2026-02-15",
+      "food": "Dubai Chocolate",
+      "views": 782293,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "ASMR MUKBANG｜DUBAI CHOCOLATE PARTY 초콜릿 파티 *두바이 쫀득 쿠키, 떠먹는 두바이 초코케이크 EATING SOUNDS 디저트 먹방",
+        "channel": "Mellawnie ASMR 멜라우니",
+        "url": "https://www.youtube.com/watch?v=sZq2YlX7m4g",
+        "views": 782293
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 94,
+      "date": "2026-02-16",
+      "food": "Noodles",
+      "views": 479505,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "The Best Noodles 🥵🍜 Mukbang Asmr Compilation Satisfying",
+        "channel": "SP7SAM",
+        "url": "https://www.youtube.com/watch?v=RsoXccWTh90",
+        "views": 479505
+      },
+      "runnersUp": [
+        {
+          "food": "Desserts",
+          "views": 342745
+        }
+      ]
+    },
+    {
+      "day": 95,
+      "date": "2026-02-17",
+      "food": "Burritos",
+      "views": 2552986,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Proof America is living in 2050… #food #eating #mukbang #burrito #Recipe",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=6_7fTcb0ZUw",
+        "views": 2552986
+      },
+      "runnersUp": [
+        {
+          "food": "Lechon",
+          "views": 636478
+        }
+      ]
+    },
+    {
+      "day": 96,
+      "date": "2026-02-18",
+      "food": "Chicken",
+      "views": 8610832,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Egg inside the chicken 🍗 #asmr #mukbang #streetfood",
+        "channel": "Great Indian Asmr",
+        "url": "https://www.youtube.com/watch?v=pPHSZ1fB4cc",
+        "views": 8610832
+      },
+      "runnersUp": [
+        {
+          "food": "Seafood Boil",
+          "views": 6501990
+        },
+        {
+          "food": "Ice Cream",
+          "views": 1210930
+        }
+      ]
+    },
+    {
+      "day": 97,
+      "date": "2026-02-19",
+      "food": "Pastries",
+      "views": 2736344,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Extra Crunchy Pastries 🍋🥭#pastries #crunchy #asmr #mukbang #mukbangeatingshow foodie beautiful",
+        "channel": "BaklaEats",
+        "url": "https://www.youtube.com/watch?v=KJK2ETIIDr4",
+        "views": 2736344
+      },
+      "runnersUp": [
+        {
+          "food": "BBQ",
+          "views": 716685
+        }
+      ]
+    },
+    {
+      "day": 98,
+      "date": "2026-02-20",
+      "food": "Noodles",
+      "views": 19257373,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Hot Cheetos Noodles 🇺🇸 vs the World 🇯🇵 🇸🇬 🇻🇳 🇰🇷",
+        "channel": "Hungry FAM",
+        "url": "https://www.youtube.com/watch?v=FV65xBfM-Mo",
+        "views": 19257373
+      },
+      "runnersUp": [
+        {
+          "food": "Ice Cream",
+          "views": 4329353
+        },
+        {
+          "food": "Sushi",
+          "views": 3673690
+        }
+      ]
+    },
+    {
+      "day": 99,
+      "date": "2026-02-21",
+      "food": "Onion Chutney",
+      "views": 7537924,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Onion chutney #asmr #mukbang #streetfood",
+        "channel": "Great Indian Asmr",
+        "url": "https://www.youtube.com/watch?v=Gc6DRm-dnco",
+        "views": 7537924
+      },
+      "runnersUp": [
+        {
+          "food": "Chicken Curry",
+          "views": 4434076
+        },
+        {
+          "food": "Dubai Chewy Cookie",
+          "views": 3873683
+        }
+      ]
+    },
+    {
+      "day": 100,
+      "date": "2026-02-22",
+      "food": "Black Bean Noodles",
+      "views": 11682132,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Black bean noodles🖤 #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=mV7q9S2dET8",
+        "views": 11682132
+      },
+      "runnersUp": [
+        {
+          "food": "Salmon",
+          "views": 8975801
+        }
+      ]
+    },
+    {
+      "day": 101,
+      "date": "2026-02-23",
+      "food": "Empanadas",
+      "views": 2098621,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "TRYING FILIPINO FOOD (ILOCOS EMPANADAS) 😍🔥 #shorts",
+        "channel": "Anali",
+        "url": "https://www.youtube.com/watch?v=1fLAtetas5E",
+        "views": 2098621
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 102,
+      "date": "2026-02-24",
+      "food": "Fried Chicken",
+      "views": 19241916,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "KFC Chicken❤️ #mukbang #chicken #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=Mw8kBSA3x2o",
+        "views": 19241916
+      },
+      "runnersUp": [
+        {
+          "food": "Chicken",
+          "views": 3482769
+        }
+      ]
+    },
+    {
+      "day": 103,
+      "date": "2026-02-25",
+      "food": "Spicy Chicken",
+      "views": 68148181,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Crazy Spicy Chicken Challenge🍗",
+        "channel": "multieater",
+        "url": "https://www.youtube.com/watch?v=NqG8RY-qX3g",
+        "views": 68148181
+      },
+      "runnersUp": [
+        {
+          "food": "Pork Belly",
+          "views": 912710
+        }
+      ]
+    },
+    {
+      "day": 104,
+      "date": "2026-02-26",
+      "food": "Rice Paper",
+      "views": 5642230,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Rice Paper📄 #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=83bLwX2A_Hg",
+        "views": 5642230
+      },
+      "runnersUp": [
+        {
+          "food": "Ice Cream",
+          "views": 984499
+        }
+      ]
+    },
+    {
+      "day": 105,
+      "date": "2026-02-27",
+      "food": "Manchurian",
+      "views": 5747634,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Maggie Manchurian Balls #asmr #mukbang #streetfood",
+        "channel": "Great Indian Asmr",
+        "url": "https://www.youtube.com/watch?v=1H5J_RBfkbE",
+        "views": 5747634
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 106,
+      "date": "2026-02-28",
+      "food": "Cheese",
+      "views": 7726269,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Cheese #mukbang #challenge #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=K9oKc5Zmpjk",
+        "views": 7726269
+      },
+      "runnersUp": [
+        {
+          "food": "Pastries",
+          "views": 2884818
+        },
+        {
+          "food": "Fried Chicken",
+          "views": 1000083
+        }
+      ]
+    },
+    {
+      "day": 107,
+      "date": "2026-03-01",
+      "food": "Chicken Wings",
+      "views": 5301548,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "WINGSTOP MUKBANG 🍗😍",
+        "channel": "janemukbangs",
+        "url": "https://www.youtube.com/watch?v=JXOxYeIAF9k",
+        "views": 5301548
+      },
+      "runnersUp": [
+        {
+          "food": "Spam",
+          "views": 4824026
+        },
+        {
+          "food": "Frozen Meals",
+          "views": 1849059
+        }
+      ]
+    },
+    {
+      "day": 108,
+      "date": "2026-03-02",
+      "food": "Momos",
+      "views": 1442491,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Spicy momo 🔥😍🤍 @Mikasafoodie #mukbang #asmrfood #eatingshow #spicy #momoa#streetfood #bigbites",
+        "channel": "menu_dishes",
+        "url": "https://www.youtube.com/watch?v=DMyKznfqI1Q",
+        "views": 1442491
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 109,
+      "date": "2026-03-03",
+      "food": "Desserts",
+      "views": 10917651,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Diabetes day in Korea🇰🇷 #dessert #mukbang #korean #korea #seoul #foodie #yummy",
+        "channel": "Hankooktasty",
+        "url": "https://www.youtube.com/watch?v=BIKRtQjK6ts",
+        "views": 10917651
+      },
+      "runnersUp": [
+        {
+          "food": "Cake",
+          "views": 3333589
+        },
+        {
+          "food": "Mille Crepe Cake",
+          "views": 2386408
+        }
+      ]
+    },
+    {
+      "day": 110,
+      "date": "2026-03-04",
+      "food": "Buldak Noodles",
+      "views": 11202664,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Buldak Mayo: Don't make the same mistake I did (Size 100) ❌ #mukbanginternational",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=2pnuHjgfECw",
+        "views": 11202664
+      },
+      "runnersUp": [
+        {
+          "food": "Mozzarella Sticks",
+          "views": 2294804
+        },
+        {
+          "food": "Mango",
+          "views": 866538
+        }
+      ]
+    },
+    {
+      "day": 111,
+      "date": "2026-03-05",
+      "food": "Fried Chicken",
+      "views": 2005343,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Same @kfc  I loved growing up, now spiced up with their new Nashville Hot sauce 🍗🌶️#KFC_Partner",
+        "channel": "janemukbangs",
+        "url": "https://www.youtube.com/watch?v=PhS8McJbp6U",
+        "views": 2005343
+      },
+      "runnersUp": [
+        {
+          "food": "Gummies",
+          "views": 1242012
+        }
+      ]
+    },
+    {
+      "day": 112,
+      "date": "2026-03-06",
+      "food": "Beef",
+      "views": 70163274,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Which beef do you guys prefer？ #funny #mukbang",
+        "channel": "FatSongsong and ThinErmao",
+        "url": "https://www.youtube.com/watch?v=d6Dk8gwCMBY",
+        "views": 70163274
+      },
+      "runnersUp": [
+        {
+          "food": "Corn Dogs",
+          "views": 19160421
+        },
+        {
+          "food": "Tteokbokki",
+          "views": 671648
+        }
+      ]
+    },
+    {
+      "day": 113,
+      "date": "2026-03-07",
+      "food": "Sausage",
+      "views": 4442121,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Crazy Spicy Buldak Sausage Challenge 🔥 #Mukbang",
+        "channel": "Chew Pop",
+        "url": "https://www.youtube.com/watch?v=hvWheZJsFgg",
+        "views": 4442121
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 114,
+      "date": "2026-03-08",
+      "food": "Gummies",
+      "views": 1031015,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Gummy haul from Poppin’ Candy 💕🍭🍬 #candyreview #tastetest #gummycandyasmr #mukbang #tastetest",
+        "channel": "Hallie Parrott",
+        "url": "https://www.youtube.com/watch?v=1VA2asEgbns",
+        "views": 1031015
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 773551
+        }
+      ]
+    },
+    {
+      "day": 115,
+      "date": "2026-03-09",
+      "food": "Green Mango",
+      "views": 12325212,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Manggang Hilaw BONCABE 1-100 Percent!?🥵 #GreenMango#Boncabe  #mukbangmangga #ManggaHilaw",
+        "channel": "EncantoBANG",
+        "url": "https://www.youtube.com/watch?v=f-9gSeys3gI",
+        "views": 12325212
+      },
+      "runnersUp": [
+        {
+          "food": "Omelette",
+          "views": 5018805
+        },
+        {
+          "food": "Fried Chicken",
+          "views": 2608670
+        }
+      ]
+    },
+    {
+      "day": 116,
+      "date": "2026-03-10",
+      "food": "Kielbasa Sausage",
+      "views": 12215966,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Kielbasa Sausage… But with a Twist! 🌭😳 #mukbang",
+        "channel": "with  Celine",
+        "url": "https://www.youtube.com/watch?v=sZzrOK5PUfw",
+        "views": 12215966
+      },
+      "runnersUp": [
+        {
+          "food": "Pork Curry",
+          "views": 6318094
+        },
+        {
+          "food": "Frozen Meals",
+          "views": 891864
+        }
+      ]
+    },
+    {
+      "day": 117,
+      "date": "2026-03-11",
+      "food": "Seafood Boil",
+      "views": 1773641,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Let’s eat a seafood boil for the first time… #fruitriotpartner #food #eating #mukbang @eatfruitriot",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=W_ho0d20t1g",
+        "views": 1773641
+      },
+      "runnersUp": [
+        {
+          "food": "Chocolate",
+          "views": 1153707
+        },
+        {
+          "food": "Donuts",
+          "views": 977922
+        }
+      ]
+    },
+    {
+      "day": 118,
+      "date": "2026-03-12",
+      "food": "Kimchi",
+      "views": 10338695,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Kimchi #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=5x3CwEyy8Eg",
+        "views": 10338695
+      },
+      "runnersUp": [
+        {
+          "food": "Chicken Wings",
+          "views": 4183558
+        },
+        {
+          "food": "Momos",
+          "views": 774733
+        }
+      ]
+    },
+    {
+      "day": 119,
+      "date": "2026-03-13",
+      "food": "Cream Pies",
+      "views": 3044344,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Worst Creme Pie?🥴 #littledebbie #sweets #mukbang",
+        "channel": "James Kibs",
+        "url": "https://www.youtube.com/watch?v=H8lZmpHYgKE",
+        "views": 3044344
+      },
+      "runnersUp": [
+        {
+          "food": "Jellyfish",
+          "views": 1867187
+        },
+        {
+          "food": "Seafood Rice Bowl",
+          "views": 1069490
+        }
+      ]
+    },
+    {
+      "day": 120,
+      "date": "2026-03-14",
+      "food": "Buldak Noodles",
+      "views": 109722436,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Buldak challenge🔥 #mukbang #challenge #stoneychoi @spizee",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=_20XvSXjEoc",
+        "views": 109722436
+      },
+      "runnersUp": [
+        {
+          "food": "Chicken",
+          "views": 1157956
+        }
+      ]
+    },
+    {
+      "day": 121,
+      "date": "2026-03-15",
+      "food": "Spicy Noodles",
+      "views": 573545951,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Would you dare eat ghost pepper noodles？ #funny #food",
+        "channel": "FatSongsong and ThinErmao",
+        "url": "https://www.youtube.com/watch?v=xhSY8wXE8vc",
+        "views": 573545951
+      },
+      "runnersUp": [
+        {
+          "food": "King Crab",
+          "views": 34751663
+        },
+        {
+          "food": "Tteokbokki",
+          "views": 6119277
+        }
+      ]
+    },
+    {
+      "day": 122,
+      "date": "2026-03-16",
+      "food": "Fast Food",
+      "views": 1105254,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "TIKTOK Mukbang Compilation | Burger King, Wingstop, Buldak, Dave's Hot Chicken & More!",
+        "channel": "Snakzy",
+        "url": "https://www.youtube.com/watch?v=oHgugpGPXuw",
+        "views": 1105254
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 123,
+      "date": "2026-03-17",
+      "food": "Indian Food",
+      "views": 7450542,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "TRYING INDIAN FOOD I’VE NEVER HAD BEFORE 😯 #shorts",
+        "channel": "Anali",
+        "url": "https://www.youtube.com/watch?v=4plg1EvLfpc",
+        "views": 7450542
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 124,
+      "date": "2026-03-18",
+      "food": "Buldak Noodles",
+      "views": 7339090,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "What’s The Worst Buldak?🌶️ #ramen #buldak #mukbang",
+        "channel": "James Kibs",
+        "url": "https://www.youtube.com/watch?v=9EbjWBHL3pE",
+        "views": 7339090
+      },
+      "runnersUp": [
+        {
+          "food": "Desserts",
+          "views": 3526017
+        }
+      ]
+    },
+    {
+      "day": 125,
+      "date": "2026-03-19",
+      "food": "Ramen",
+      "views": 2544928,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Shin ramyun #mukbang #eating #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=duPUaTqjy_M",
+        "views": 2544928
+      },
+      "runnersUp": [
+        {
+          "food": "British Food",
+          "views": 1345443
+        }
+      ]
+    },
+    {
+      "day": 126,
+      "date": "2026-03-20",
+      "food": "Ramen",
+      "views": 13272826,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "The Best Creamy Mayo Ramen Recipe #asmrfood #mukbang",
+        "channel": "Hailey Kim",
+        "url": "https://www.youtube.com/watch?v=0UFP6ygFsu0",
+        "views": 13272826
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 127,
+      "date": "2026-03-21",
+      "food": "Buldak Noodles",
+      "views": 36457046,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Friends vs. Besties Buldak Ramen🤤🤤💀💀with ​⁠@Koreanosh",
+        "channel": "IamfromKorea",
+        "url": "https://www.youtube.com/watch?v=-2BwL2NDj1M",
+        "views": 36457046
+      },
+      "runnersUp": [
+        {
+          "food": "Beef",
+          "views": 18947823
+        },
+        {
+          "food": "Cookie Pie",
+          "views": 1347811
+        }
+      ]
+    },
+    {
+      "day": 128,
+      "date": "2026-03-22",
+      "food": "Kielbasa Sausage",
+      "views": 12831354,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Kielbasa sausage🔥 #mukbang #challenge #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=qT-fj8NYIGY",
+        "views": 12831354
+      },
+      "runnersUp": [
+        {
+          "food": "Chocolate",
+          "views": 3379106
+        },
+        {
+          "food": "Burrito",
+          "views": 1689539
+        }
+      ]
+    },
+    {
+      "day": 129,
+      "date": "2026-03-23",
+      "food": "Pastries",
+      "views": 7042883,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "500$ Crunchy Pastries 🥭🍋🍎 #pastries #crunchy #asmr #mukbang #mukbangeatingshow",
+        "channel": "BaklaEats",
+        "url": "https://www.youtube.com/watch?v=ZrP6cN4TEsA",
+        "views": 7042883
+      },
+      "runnersUp": [
+        {
+          "food": "Garlic",
+          "views": 2266233
+        },
+        {
+          "food": "Fried Chicken",
+          "views": 1364902
+        }
+      ]
+    },
+    {
+      "day": 130,
+      "date": "2026-03-24",
+      "food": "Chowmein",
+      "views": 3177847,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "ASMR Mukbang Eating Chowmein, Chips & Momos 🍜🥟🥔🔥 | Viral Eating Challenge | Satisfying ASMR #momos",
+        "channel": "SakshiEats",
+        "url": "https://www.youtube.com/watch?v=dQU-ahcsGGg",
+        "views": 3177847
+      },
+      "runnersUp": [
+        {
+          "food": "Soba",
+          "views": 2020018
+        },
+        {
+          "food": "Ramen",
+          "views": 1992608
+        }
+      ]
+    },
+    {
+      "day": 131,
+      "date": "2026-03-25",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 0,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 132,
+      "date": "2026-03-26",
+      "food": "Smoked Salmon",
+      "views": 2494312,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Salmon Maxxing #salmon #smokedsalmon #mukbang",
+        "channel": "James Kibs",
+        "url": "https://www.youtube.com/watch?v=1dxLG1Kqyjk",
+        "views": 2494312
+      },
+      "runnersUp": [
+        {
+          "food": "Snacks",
+          "views": 1804167
+        }
+      ]
+    },
+    {
+      "day": 133,
+      "date": "2026-03-27",
+      "food": "Frozen Meals",
+      "views": 3790524,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Worst Michelina’s Frozen Meal?🥴 #food #frozenmeal #mukbang",
+        "channel": "James Kibs",
+        "url": "https://www.youtube.com/watch?v=oSQWvRLVpjA",
+        "views": 3790524
+      },
+      "runnersUp": [
+        {
+          "food": "Chocolate Cake",
+          "views": 2792377
+        },
+        {
+          "food": "Pasta",
+          "views": 2589175
+        }
+      ]
+    },
+    {
+      "day": 134,
+      "date": "2026-03-28",
+      "food": "Watermelon",
+      "views": 314579,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Watermelon Eating #mukbang #asmr #shortvideo #viralshort #viral #shorts #viralvideo #short #food",
+        "channel": "RumonEats",
+        "url": "https://www.youtube.com/watch?v=6OO6tJc67u0",
+        "views": 314579
+      },
+      "runnersUp": [
+        {
+          "food": "Balut",
+          "views": 304734
+        }
+      ]
+    },
+    {
+      "day": 135,
+      "date": "2026-03-29",
+      "food": "Buldak Noodles",
+      "views": 1256507,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "ASMR MUKBANG Convenience store, FIRE Noodle, HOT DOG, Tteokbokki | Chef Meow First meet Pomni | TADC",
+        "channel": "Chef Meow Mukbang",
+        "url": "https://www.youtube.com/watch?v=oLvKiSPYA-A",
+        "views": 1256507
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 136,
+      "date": "2026-03-30",
+      "food": "Oysters",
+      "views": 26625500,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Oysters today + one adorable chick bun — yay! (੭ˊᵕˋ)੭*ଘ #babygirl #babyeating #cute #baby",
+        "channel": "numbabytiana",
+        "url": "https://www.youtube.com/watch?v=LzAC8unO5rc",
+        "views": 26625500
+      },
+      "runnersUp": [
+        {
+          "food": "Fruit Desserts",
+          "views": 2609740
+        },
+        {
+          "food": "Dubai Chewy Cookie",
+          "views": 598344
+        }
+      ]
+    },
+    {
+      "day": 137,
+      "date": "2026-03-31",
+      "food": "Candy",
+      "views": 26085791,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Let’s eat 100 year old candy… #food #eating #candy #asmr #mukbang #shorts",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=gWbxjdL4u0k",
+        "views": 26085791
+      },
+      "runnersUp": [
+        {
+          "food": "Sausage",
+          "views": 25077304
+        },
+        {
+          "food": "Dubai Chewy Cookie",
+          "views": 10453
+        }
+      ]
+    },
+    {
+      "day": 138,
+      "date": "2026-04-01",
+      "food": "Momos",
+      "views": 1924466,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "EXTREME SPICY NEPALI MUKBANG😱🔥FRY JHOL MOMO🥟GILO CHATPAEY🌶️PANIPURI + CHOWMEIN | #mikasa",
+        "channel": "Mikasa",
+        "url": "https://www.youtube.com/watch?v=Ibmz-9Qtj9o",
+        "views": 1924466
+      },
+      "runnersUp": [
+        {
+          "food": "Cookies",
+          "views": 377607
+        },
+        {
+          "food": "Soup Dumplings",
+          "views": 196515
+        }
+      ]
+    },
+    {
+      "day": 139,
+      "date": "2026-04-02",
+      "food": "Buldak Noodles",
+      "views": 5582956,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Buldak challenge part 1 🔥 #challenge #mukbang #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=7yD3bMwcPK0",
+        "views": 5582956
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 140,
+      "date": "2026-04-03",
+      "food": "Yakisoba",
+      "views": 662475,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Worst Maruchan Yakisoba?🥴 #food #maruchan #mukbang",
+        "channel": "James Kibs",
+        "url": "https://www.youtube.com/watch?v=sqcQI9cnvtI",
+        "views": 662475
+      },
+      "runnersUp": [
+        {
+          "food": "Candy",
+          "views": 608161
+        }
+      ]
+    },
+    {
+      "day": 141,
+      "date": "2026-04-04",
+      "food": "Ramen",
+      "views": 5584534,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "The Best Seafood Hangover Ramen Recipe #asmrfood #mukbang",
+        "channel": "Hailey Kim",
+        "url": "https://www.youtube.com/watch?v=uOX9sKPCY5s",
+        "views": 5584534
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 3629598
+        },
+        {
+          "food": "Ayam Gepuk",
+          "views": 1382838
+        }
+      ]
+    },
+    {
+      "day": 142,
+      "date": "2026-04-05",
+      "food": "Cheetos",
+      "views": 17560071,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Giant Cheetos🔥 #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=TmqJMSsQ9HQ",
+        "views": 17560071
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 143,
+      "date": "2026-04-06",
+      "food": "Ramen",
+      "views": 2038071,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Nongshim Shin Ramyeon Hot Blackbean Ramen & Noodles Mukbang",
+        "channel": "Xoey",
+        "url": "https://www.youtube.com/watch?v=FTF6In7ZwDs",
+        "views": 2038071
+      },
+      "runnersUp": [
+        {
+          "food": "Glass Noodles",
+          "views": 1067652
+        },
+        {
+          "food": "Daal Chawal",
+          "views": 865310
+        }
+      ]
+    },
+    {
+      "day": 144,
+      "date": "2026-04-07",
+      "food": "Buldak Noodles",
+      "views": 23294347,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Buldak carbonara challenge #challenge #mukbang #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=Vfx13h09TYE",
+        "views": 23294347
+      },
+      "runnersUp": [
+        {
+          "food": "Ramen",
+          "views": 2438551
+        },
+        {
+          "food": "Burrito",
+          "views": 1530305
+        }
+      ]
+    },
+    {
+      "day": 145,
+      "date": "2026-04-08",
+      "food": "Shrimp",
+      "views": 1048854,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "ASMR Giant Chili Mayo Shrimp【Mukbang/ Eating Sounds】【English subtitles】",
+        "channel": "MIYU ASMR",
+        "url": "https://www.youtube.com/watch?v=lAv9LAZWsME",
+        "views": 1048854
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 146,
+      "date": "2026-04-09",
+      "food": "Fried Rice",
+      "views": 3250165,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Buldak fried rice🔥 #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=zLlMOmT7lJM",
+        "views": 3250165
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 147,
+      "date": "2026-04-10",
+      "food": "Meat",
+      "views": 3448328,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Expensive Meat Sponsored By Menufit #meat #meatlovers #mukbang",
+        "channel": "James Kibs",
+        "url": "https://www.youtube.com/watch?v=jedx0UJfVqY",
+        "views": 3448328
+      },
+      "runnersUp": [
+        {
+          "food": "Fast Food",
+          "views": 965291
+        }
+      ]
+    },
+    {
+      "day": 148,
+      "date": "2026-04-11",
+      "food": "Tteokbokki",
+      "views": 9962576,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Tteokbokki #challenge #mukbang #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=YG-rWe7a0iM",
+        "views": 9962576
+      },
+      "runnersUp": [
+        {
+          "food": "Mozzarella Sticks",
+          "views": 3043096
+        }
+      ]
+    },
+    {
+      "day": 149,
+      "date": "2026-04-12",
+      "food": "Birria Tacos",
+      "views": 2782403,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "cheesy Birria tacos!",
+        "channel": "Alivia Donai ",
+        "url": "https://www.youtube.com/watch?v=tmwTk8BWyEE",
+        "views": 2782403
+      },
+      "runnersUp": [
+        {
+          "food": "Hot Dogs",
+          "views": 2722406
+        },
+        {
+          "food": "Cheeseburger",
+          "views": 1824804
+        }
+      ]
+    },
+    {
+      "day": 150,
+      "date": "2026-04-13",
+      "food": "Spicy Noodles",
+      "views": 40509936,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Giant 1000% Noodle Mukbang !!",
+        "channel": "MiniMoochi",
+        "url": "https://www.youtube.com/watch?v=Vu0RvnxUJVs",
+        "views": 40509936
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 10309211
+        },
+        {
+          "food": "Buldak Noodles",
+          "views": 8172220
+        }
+      ]
+    },
+    {
+      "day": 151,
+      "date": "2026-04-14",
+      "food": "Chicken",
+      "views": 3130591,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "In case your mom didn’t teach you… #food #eating #mukbang #EasyRecipe #chicken",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=u98ANMEGiWg",
+        "views": 3130591
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 2165086
+        },
+        {
+          "food": "Spicy Noodles",
+          "views": 1907923
+        }
+      ]
+    },
+    {
+      "day": 152,
+      "date": "2026-04-15",
+      "food": "Sausage",
+      "views": 32730507,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Sausage VS Spicy Sauce #food #cooking #funny",
+        "channel": "亚东大大",
+        "url": "https://www.youtube.com/watch?v=7OCJLD7E6z4",
+        "views": 32730507
+      },
+      "runnersUp": [
+        {
+          "food": "Ice Cream",
+          "views": 2923647
+        }
+      ]
+    },
+    {
+      "day": 153,
+      "date": "2026-04-16",
+      "food": "Ramen",
+      "views": 3129055,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Shin ramyun challenge #challenge #mukbang #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=1PpvPXRQM3Q",
+        "views": 3129055
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 154,
+      "date": "2026-04-17",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 1,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 155,
+      "date": "2026-04-18",
+      "food": "Buldak Noodles",
+      "views": 31646911,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "🌶️Buldak + 🍜korean ramyeon : 1 Second vs 100 Hour",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=BOKqN8qtECQ",
+        "views": 31646911
+      },
+      "runnersUp": [
+        {
+          "food": "Bakso",
+          "views": 1225911
+        }
+      ]
+    },
+    {
+      "day": 156,
+      "date": "2026-04-19",
+      "food": "Hot Dogs",
+      "views": 6968649,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Moona 🤝 hotdogs! #rockpaperscissors #rockpaperscissorsfoodchallenge #foodchallenge #family",
+        "channel": "Thesisterz",
+        "url": "https://www.youtube.com/watch?v=V-EUav384wo",
+        "views": 6968649
+      },
+      "runnersUp": [
+        {
+          "food": "Cheetos Chicken",
+          "views": 5291139
+        },
+        {
+          "food": "Chicken Wings",
+          "views": 2834548
+        }
+      ]
+    },
+    {
+      "day": 157,
+      "date": "2026-04-20",
+      "food": "Shaved Ice",
+      "views": 15105824,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Songsong made shaved ice for Ermao❤️ #funny #mukbang #foodchallenge",
+        "channel": "FatSongsong and ThinErmao",
+        "url": "https://www.youtube.com/watch?v=avlZTNfalFQ",
+        "views": 15105824
+      },
+      "runnersUp": [
+        {
+          "food": "Taco Bell",
+          "views": 7526654
+        },
+        {
+          "food": "Buldak Noodles",
+          "views": 1151405
+        }
+      ]
+    },
+    {
+      "day": 158,
+      "date": "2026-04-21",
+      "food": "Buldak Noodles",
+      "views": 76468910,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "How spicy can you take your turkey noodles #funny #mukbang",
+        "channel": "FatSongsong and ThinErmao",
+        "url": "https://www.youtube.com/watch?v=ywso6K52krk",
+        "views": 76468910
+      },
+      "runnersUp": [
+        {
+          "food": "Noodles",
+          "views": 7110535
+        },
+        {
+          "food": "Instant Noodles",
+          "views": 4423793
+        }
+      ]
+    },
+    {
+      "day": 159,
+      "date": "2026-04-22",
+      "food": "Donuts",
+      "views": 5671091,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "🍩Donuts vs Press Machine Mukbang 😋",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=Mw9NoztVdO0",
+        "views": 5671091
+      },
+      "runnersUp": [
+        {
+          "food": "Pasta",
+          "views": 4480139
+        },
+        {
+          "food": "Beef Balls",
+          "views": 2467602
+        }
+      ]
+    },
+    {
+      "day": 160,
+      "date": "2026-04-23",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 4,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 161,
+      "date": "2026-04-24",
+      "food": "Wax Candy",
+      "views": 2463990,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "ROBLOX WAX CANDY, STRAWBERRY TANGHULU, SOUR JELLY ASMR",
+        "channel": "choa asmr",
+        "url": "https://www.youtube.com/watch?v=EENYr1cwNTA",
+        "views": 2463990
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 162,
+      "date": "2026-04-25",
+      "food": "Buldak Noodles",
+      "views": 17732176,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "CVS Convenience Store Food MUKBANG FIRE NOODLES Fried Chicken EATING by HIU 하이유",
+        "channel": "HIU English 하이유 잉글리시 ",
+        "url": "https://www.youtube.com/watch?v=ZNFUUumZkOk",
+        "views": 17732176
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 163,
+      "date": "2026-04-26",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 1,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 164,
+      "date": "2026-04-27",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 1,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 165,
+      "date": "2026-04-28",
+      "food": "Fried Chicken",
+      "views": 20689913,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "🇰🇷Korean BBQ Chicken with Global Sauces🇮🇳🇺🇸🇯🇵🇹🇭",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=u9B-rDWa60o",
+        "views": 20689913
+      },
+      "runnersUp": [
+        {
+          "food": "Onion",
+          "views": 10364585
+        }
+      ]
+    },
+    {
+      "day": 166,
+      "date": "2026-04-29",
+      "food": "Chocolate",
+      "views": 6269107,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Eating crunchy chocolate at 2 AM… #trufrupartner #food #eating #mukbang #chocolate @trufruofficial",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=3Kb_2TfLFAc",
+        "views": 6269107
+      },
+      "runnersUp": [
+        {
+          "food": "Pork Belly",
+          "views": 2120297
+        }
+      ]
+    },
+    {
+      "day": 167,
+      "date": "2026-04-30",
+      "food": "Fried Chicken",
+      "views": 31830730,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "🍗1 Second vs 100 Hours Fried Chicken Experiment!",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=Ke9kxArp0vI",
+        "views": 31830730
+      },
+      "runnersUp": [
+        {
+          "food": "Desserts",
+          "views": 3072806
+        },
+        {
+          "food": "Cake",
+          "views": 2563211
+        }
+      ]
+    },
+    {
+      "day": 168,
+      "date": "2026-05-01",
+      "food": "School Lunch",
+      "views": 16211215,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "American High School Lunch Part 2 🇺🇸🏫  #usa #mukbang #schoollunch",
+        "channel": "Gaezari 게자리",
+        "url": "https://www.youtube.com/watch?v=3CCV1Xc6ntY",
+        "views": 16211215
+      },
+      "runnersUp": [
+        {
+          "food": "Ramen",
+          "views": 4941996
+        },
+        {
+          "food": "Whipped Cream",
+          "views": 2566624
+        }
+      ]
+    },
+    {
+      "day": 169,
+      "date": "2026-05-02",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 2,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 170,
+      "date": "2026-05-03",
+      "food": "Buldak Noodles",
+      "views": 54075334,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Pick Your Family 3 🍜(Buldak)",
+        "channel": "SUSU cook",
+        "url": "https://www.youtube.com/watch?v=1Bl80eb0FLc",
+        "views": 54075334
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 1594219
+        },
+        {
+          "food": "Pastries",
+          "views": 1437345
+        }
+      ]
+    },
+    {
+      "day": 171,
+      "date": "2026-05-04",
+      "food": "Ramen",
+      "views": 1253662,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Ramen vs Time (1S vs 10H)🍜⏰🔥 Ramen mukbang",
+        "channel": "RealGojo eats",
+        "url": "https://www.youtube.com/watch?v=2tJVIHi5Zqk",
+        "views": 1253662
+      },
+      "runnersUp": [
+        {
+          "food": "Sushi",
+          "views": 1112277
+        }
+      ]
+    },
+    {
+      "day": 172,
+      "date": "2026-05-05",
+      "food": "Green Chili",
+      "views": 15688861,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Very Spicy Green Chilli,Rice Eating #mukbang #asmr #shorts #viralshort #short #viralvideo #food #eat",
+        "channel": "RumonEats",
+        "url": "https://www.youtube.com/watch?v=8f7irXsFoxg",
+        "views": 15688861
+      },
+      "runnersUp": [
+        {
+          "food": "Imitation Crab",
+          "views": 2048839
+        },
+        {
+          "food": "Bone Marrow",
+          "views": 1815153
+        }
+      ]
+    },
+    {
+      "day": 173,
+      "date": "2026-05-06",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 2,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 174,
+      "date": "2026-05-07",
+      "food": "Buldak Noodles",
+      "views": 7368039,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "JOLLIBEE & EXTRA SPICY BULDAK RAMEN 🥵🍗 #shorts",
+        "channel": "Anali",
+        "url": "https://www.youtube.com/watch?v=AYQRtuMoAPE",
+        "views": 7368039
+      },
+      "runnersUp": [
+        {
+          "food": "Candied Grapes",
+          "views": 4823285
+        },
+        {
+          "food": "Rice",
+          "views": 2854632
+        }
+      ]
+    },
+    {
+      "day": 175,
+      "date": "2026-05-08",
+      "food": "Desserts",
+      "views": 6779067,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "$1000 most expensive dessert race eating challenge #food #eating #mukbang #cake #mochi",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=qA0AY4TiGBo",
+        "views": 6779067
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 176,
+      "date": "2026-05-09",
+      "food": "Buldak Noodles",
+      "views": 3999338,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Buldak noodles mukbang with different flavor combos 🍜🔥#mukbang #asmr #noodles #tiktokfood",
+        "channel": "bro_snakc",
+        "url": "https://www.youtube.com/watch?v=ZHDTcWNGliQ",
+        "views": 3999338
+      },
+      "runnersUp": [
+        {
+          "food": "Malatang",
+          "views": 2255
+        }
+      ]
+    },
+    {
+      "day": 177,
+      "date": "2026-05-10",
+      "food": "McDonald's",
+      "views": 8916772,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Mcdonalds🍔 #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=y9pzeykGMa8",
+        "views": 8916772
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 1361604
+        },
+        {
+          "food": "Malatang",
+          "views": 4592
+        }
+      ]
+    },
+    {
+      "day": 178,
+      "date": "2026-05-11",
+      "food": "Buldak Noodles",
+      "views": 19409110,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "1 sec VS 1 hour Buldak ramen🔥 #mukbang",
+        "channel": "ChloEats",
+        "url": "https://www.youtube.com/watch?v=Zy6DjlC3aEE",
+        "views": 19409110
+      },
+      "runnersUp": [
+        {
+          "food": "Korean Corn Dog",
+          "views": 7588211
+        },
+        {
+          "food": "Dubai Chocolate",
+          "views": 2994523
+        }
+      ]
+    },
+    {
+      "day": 179,
+      "date": "2026-05-12",
+      "food": "Buldak Noodles",
+      "views": 13700670,
+      "videoCount": 2,
+      "videosThatDay": 10,
+      "topVideo": {
+        "title": "Buldak🔥🔥🔥 #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=aXrrS1pAqhk",
+        "views": 8444244
+      },
+      "runnersUp": [
+        {
+          "food": "Chocolate",
+          "views": 1985947
+        },
+        {
+          "food": "Candy",
+          "views": 1179834
+        }
+      ]
+    },
+    {
+      "day": 180,
+      "date": "2026-05-13",
+      "food": "Bibim Noodles",
+      "views": 1504337,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Paldo Bibimmen Ramyeon Hot Blackbean Ramen & Noodle Mukbang",
+        "channel": "Xoey",
+        "url": "https://www.youtube.com/watch?v=T6J_oeRIWdk",
+        "views": 1504337
+      },
+      "runnersUp": [
+        {
+          "food": "Ramen",
+          "views": 1048
+        }
+      ]
+    },
+    {
+      "day": 181,
+      "date": "2026-05-14",
+      "food": "Tteokbokki",
+      "views": 1066385,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Making Tteokbokki for the *second* time #mukbang",
+        "channel": "Big Back Kyle",
+        "url": "https://www.youtube.com/watch?v=EyXKvC0Jf6o",
+        "views": 1066385
+      },
+      "runnersUp": [
+        {
+          "food": "Steak",
+          "views": 436192
+        },
+        {
+          "food": "Malatang",
+          "views": 1729
+        }
+      ]
+    },
+    {
+      "day": 182,
+      "date": "2026-05-15",
+      "food": "Sausage",
+      "views": 3012757,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "mukbang |This fat sausage is too spicy! Songsong took 2 steps, but it didn't reduce the spiciness",
+        "channel": "FatSongsong and ThinErmao",
+        "url": "https://www.youtube.com/watch?v=h6kmGN1Fsc0",
+        "views": 3012757
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 268061
+        },
+        {
+          "food": "Malatang",
+          "views": 4962
+        }
+      ]
+    },
+    {
+      "day": 183,
+      "date": "2026-05-16",
+      "food": "Pasta",
+      "views": 35092102,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "The Best One Pan Coconut Red Curry Pasta #asmrfood #mukbang #chicken",
+        "channel": "Hailey Kim",
+        "url": "https://www.youtube.com/watch?v=SAjEItiUbf8",
+        "views": 35092102
+      },
+      "runnersUp": [
+        {
+          "food": "Honey Jelly",
+          "views": 16860401
+        },
+        {
+          "food": "Wontons",
+          "views": 11947301
+        }
+      ]
+    },
+    {
+      "day": 184,
+      "date": "2026-05-17",
+      "food": "Buldak Sauce",
+      "views": 13650748,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Buldak sauce Random bite challenge Mukbang 🔥",
+        "channel": "ChloEats",
+        "url": "https://www.youtube.com/watch?v=mwzTHJ-3-Lw",
+        "views": 13650748
+      },
+      "runnersUp": [
+        {
+          "food": "Chicken Wings",
+          "views": 6329968
+        },
+        {
+          "food": "Candy",
+          "views": 1569249
+        }
+      ]
+    },
+    {
+      "day": 185,
+      "date": "2026-05-18",
+      "food": "Bone Marrow",
+      "views": 4616524,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Beef Marrow bones Mukbang with different flavour combos 🦴 🔥#mukbang #asmr #bones",
+        "channel": "bro_snakc",
+        "url": "https://www.youtube.com/watch?v=saf8vxtGHyA",
+        "views": 4616524
+      },
+      "runnersUp": [
+        {
+          "food": "Wax Candy",
+          "views": 782216
+        }
+      ]
+    },
+    {
+      "day": 186,
+      "date": "2026-05-19",
+      "food": "Mushroom",
+      "views": 10757383,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Giant Mushroom vs Buldak Sauce 😳",
+        "channel": "BiteMarket",
+        "url": "https://www.youtube.com/watch?v=7fBZd_vVMK4",
+        "views": 10757383
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 5130165
+        },
+        {
+          "food": "Desserts",
+          "views": 805936
+        }
+      ]
+    },
+    {
+      "day": 187,
+      "date": "2026-05-20",
+      "food": "Roast Beef Sandwich",
+      "views": 1160877,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Eating Some Arby’s 🥩 #arbys #food #mukbang",
+        "channel": "James Kibs",
+        "url": "https://www.youtube.com/watch?v=WFfQUYKagos",
+        "views": 1160877
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 1101924
+        },
+        {
+          "food": "Mutton Fat",
+          "views": 1096421
+        }
+      ]
+    },
+    {
+      "day": 188,
+      "date": "2026-05-21",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 0,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 189,
+      "date": "2026-05-22",
+      "food": "Spicy Chicken",
+      "views": 15806700,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "1% to 100% Spicy Chicken Gets BIGGER 🔥 #shorts #mukbang",
+        "channel": "HUBA후바",
+        "url": "https://www.youtube.com/watch?v=KCVFYRcJV3M",
+        "views": 15806700
+      },
+      "runnersUp": [
+        {
+          "food": "Barbecue",
+          "views": 5274625
+        },
+        {
+          "food": "Sausage",
+          "views": 3701618
+        }
+      ]
+    },
+    {
+      "day": 190,
+      "date": "2026-05-23",
+      "food": "Buldak Sauce",
+      "views": 6411717,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Buldak sauce Random bite challenge Mukbang 🥵",
+        "channel": "ChloEats",
+        "url": "https://www.youtube.com/watch?v=Up8eIp9Ui98",
+        "views": 6411717
+      },
+      "runnersUp": [
+        {
+          "food": "Sausage",
+          "views": 5515501
+        }
+      ]
+    },
+    {
+      "day": 191,
+      "date": "2026-05-24",
+      "food": "Takis",
+      "views": 9280404,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Giant Blue Takis #mukbang #asmr #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=fWCjH1bEk7k",
+        "views": 9280404
+      },
+      "runnersUp": [
+        {
+          "food": "Korean Street Food",
+          "views": 4701823
+        },
+        {
+          "food": "Buldak Noodles",
+          "views": 3935320
+        }
+      ]
+    },
+    {
+      "day": 192,
+      "date": "2026-05-25",
+      "food": "Fried Chicken",
+      "views": 3578829,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "1 Hour Fried Chicken 🍗 #mukbang #challenge #asmr #friedchicken",
+        "channel": "bro_snakc",
+        "url": "https://www.youtube.com/watch?v=Q_wx72zy6s8",
+        "views": 3578829
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 193,
+      "date": "2026-05-26",
+      "food": "Shawarma",
+      "views": 9865892,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "LA’s BEST Shawarma?!",
+        "channel": "1 Hour Lunch Break",
+        "url": "https://www.youtube.com/watch?v=2gE7trQ1tSc",
+        "views": 9865892
+      },
+      "runnersUp": [
+        {
+          "food": "Seafood Boil",
+          "views": 2930431
+        }
+      ]
+    },
+    {
+      "day": 194,
+      "date": "2026-05-27",
+      "food": "Desserts",
+      "views": 14892481,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "GIANT BEAUTIFUL DESSERTS IN PARIS🇫🇷🥜",
+        "channel": "janemukbangs",
+        "url": "https://www.youtube.com/watch?v=nryWMCOi_Wc",
+        "views": 14892481
+      },
+      "runnersUp": [
+        {
+          "food": "Dal Makhani",
+          "views": 7555966
+        },
+        {
+          "food": "Frozen Meal",
+          "views": 2491636
+        }
+      ]
+    },
+    {
+      "day": 195,
+      "date": "2026-05-28",
+      "food": "Shrimp Cocktail",
+      "views": 2765363,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Trying the most expensive shrimp cocktail… #food #eating #mukbang #asmr #shrimp",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=FK9uoeW8Aek",
+        "views": 2765363
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 196,
+      "date": "2026-05-29",
+      "food": "Buldak Sauce",
+      "views": 7970291,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "Buldak Sauce Random bite challenge Mukbang 🥵",
+        "channel": "ChloEats",
+        "url": "https://www.youtube.com/watch?v=J59WuOPduIM",
+        "views": 7970291
+      },
+      "runnersUp": [
+        {
+          "food": "Candy",
+          "views": 4025790
+        },
+        {
+          "food": "Seafood Boil",
+          "views": 2607910
+        }
+      ]
+    },
+    {
+      "day": 197,
+      "date": "2026-05-30",
+      "food": "Convenience Store Food",
+      "views": 13083671,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "7ELEVEn Timewatch Mukbang (Part 3) 🎰 Random Bite Challenge 🎲",
+        "channel": "RealGojo eats",
+        "url": "https://www.youtube.com/watch?v=TFqqVWrRFck",
+        "views": 13083671
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Sauce",
+          "views": 9224428
+        },
+        {
+          "food": "Shin Ramyun",
+          "views": 7027118
+        }
+      ]
+    },
+    {
+      "day": 198,
+      "date": "2026-05-31",
+      "food": "Bone Marrow",
+      "views": 9657267,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Spicy Bone Marrow ASMR Mukbang #Eating #Challenge #Mukbang #beef #lamb #asmreating",
+        "channel": "Big Bite Asmr",
+        "url": "https://www.youtube.com/watch?v=8mp33J3PXw8",
+        "views": 9657267
+      },
+      "runnersUp": [
+        {
+          "food": "Marshmallows",
+          "views": 6690386
+        }
+      ]
+    },
+    {
+      "day": 199,
+      "date": "2026-06-01",
+      "food": "Eggs",
+      "views": 8645664,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "How do you separate egg yolks from egg whites？ #funny #mukbang",
+        "channel": "FatSongsong and ThinErmao",
+        "url": "https://www.youtube.com/watch?v=2kxdHb8hgHU",
+        "views": 8645664
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 200,
+      "date": "2026-06-02",
+      "food": "Creamy Pasta",
+      "views": 13557019,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "The Best One Pan Creamy Pasta Recipe #asmrfood #mukbang",
+        "channel": "Hailey Kim",
+        "url": "https://www.youtube.com/watch?v=82YTLiB-i_U",
+        "views": 13557019
+      },
+      "runnersUp": [
+        {
+          "food": "Fish Curry",
+          "views": 7788466
+        },
+        {
+          "food": "Kimchi",
+          "views": 6841988
+        }
+      ]
+    },
+    {
+      "day": 201,
+      "date": "2026-06-03",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 0,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 202,
+      "date": "2026-06-04",
+      "food": "Honey Jelly",
+      "views": 8526363,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Honey Jelly #mukbang #challenge",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=eNXO1z6MTdU",
+        "views": 8526363
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 203,
+      "date": "2026-06-05",
+      "food": "Wasabi",
+      "views": 34080663,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "prank wasabi😭 #shorts #mukbang #prank",
+        "channel": "AiniRaaul (REAL)",
+        "url": "https://www.youtube.com/watch?v=62ctLnR8D2g",
+        "views": 34080663
+      },
+      "runnersUp": [
+        {
+          "food": "Cheesy Ramen",
+          "views": 14651485
+        },
+        {
+          "food": "BBQ Chicken Drumsticks",
+          "views": 3196825
+        }
+      ]
+    },
+    {
+      "day": 204,
+      "date": "2026-06-06",
+      "food": "Buldak Noodles",
+      "views": 9421726,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Buldak mukbang fight with mother 🌶️🌶️✊✌️✋ #mukbang #korean #mom",
+        "channel": "KoreanFoodGirl | KFG",
+        "url": "https://www.youtube.com/watch?v=ry5DLSVhoOk",
+        "views": 9421726
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 205,
+      "date": "2026-06-07",
+      "food": "Rice Cakes",
+      "views": 2805425,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Trying 7 kinds of Korean rice cakes… #food #eating #mukbang #mochi #asmr",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=68wIXn0Z0jc",
+        "views": 2805425
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 206,
+      "date": "2026-06-08",
+      "food": "Dalgona Coffee",
+      "views": 2007289,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Let’s make Dalgona coffee☕️#mukbang #coffee",
+        "channel": "Izu💪🏼イズ",
+        "url": "https://www.youtube.com/watch?v=OiyTN2OHDKs",
+        "views": 2007289
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 207,
+      "date": "2026-06-09",
+      "food": "Buldak Noodles",
+      "views": 11012784,
+      "videoCount": 2,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "buldak + tteokbokki + crab",
+        "channel": "Alivia Donai ",
+        "url": "https://www.youtube.com/watch?v=n8hI2UFxXDs",
+        "views": 9559209
+      },
+      "runnersUp": [
+        {
+          "food": "Strawberries",
+          "views": 9268790
+        },
+        {
+          "food": "Pancakes",
+          "views": 6777908
+        }
+      ]
+    },
+    {
+      "day": 208,
+      "date": "2026-06-10",
+      "food": "Jelly",
+      "views": 1825008,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "ASMR hand mukbang | Ice Cream Jelly | Rainbow Sour Gummy | Lychee Drink#asmr #stressrelief",
+        "channel": "Second Dimension Food",
+        "url": "https://www.youtube.com/watch?v=wvD7X1SCCg8",
+        "views": 1825008
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 209,
+      "date": "2026-06-11",
+      "food": "Mac and Cheese",
+      "views": 7209954,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Chipotle Chicken Mac & Cheese with a Crispy Top",
+        "channel": "Arsenio",
+        "url": "https://www.youtube.com/watch?v=ngtIQQDVomc",
+        "views": 7209954
+      },
+      "runnersUp": [
+        {
+          "food": "Fruit Desserts",
+          "views": 1430905
+        },
+        {
+          "food": "Sushi Burrito",
+          "views": 1388065
+        }
+      ]
+    },
+    {
+      "day": 210,
+      "date": "2026-06-12",
+      "food": "Fried Chicken",
+      "views": 8311788,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "KFC🍗 #mukbang",
+        "channel": "MukBoyz",
+        "url": "https://www.youtube.com/watch?v=1SAw-MXGGQ4",
+        "views": 8311788
+      },
+      "runnersUp": [
+        {
+          "food": "Korean Lunch",
+          "views": 5528418
+        },
+        {
+          "food": "Seafood Boil",
+          "views": 1068386
+        }
+      ]
+    },
+    {
+      "day": 211,
+      "date": "2026-06-13",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 0,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 212,
+      "date": "2026-06-14",
+      "food": "Sausage",
+      "views": 17352585,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Sausage🧨  #mukbang #cooking #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=EqakeDMcci4",
+        "views": 17352585
+      },
+      "runnersUp": [
+        {
+          "food": "Taco Bell",
+          "views": 1933982
+        },
+        {
+          "food": "Mutton Curry",
+          "views": 896308
+        }
+      ]
+    },
+    {
+      "day": 213,
+      "date": "2026-06-15",
+      "food": "Dumplings",
+      "views": 7553925,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Tiny Dumpling to GIANT Dumpling vs Buldak Sauce 🥟🌶️🔥",
+        "channel": "BiteMarket",
+        "url": "https://www.youtube.com/watch?v=EMgYoJl4hf4",
+        "views": 7553925
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 6991497
+        },
+        {
+          "food": "Onion",
+          "views": 4796794
+        }
+      ]
+    },
+    {
+      "day": 214,
+      "date": "2026-06-16",
+      "food": "Chili Peppers",
+      "views": 8317341,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Very Spicy Chilli,Cucumber,Rice Eating #asmr #mukbang #shortvideo #shorts #viralshort #viral #short",
+        "channel": "RumonEats",
+        "url": "https://www.youtube.com/watch?v=5iJhQt_8OfE",
+        "views": 8317341
+      },
+      "runnersUp": [
+        {
+          "food": "Spicy Noodles",
+          "views": 5064009
+        },
+        {
+          "food": "Emoji Food",
+          "views": 4544639
+        }
+      ]
+    },
+    {
+      "day": 215,
+      "date": "2026-06-17",
+      "food": "Noodles",
+      "views": 19415429,
+      "videoCount": 1,
+      "videosThatDay": 9,
+      "topVideo": {
+        "title": "🌏👍Which Asian Sauce Is The Spiciest? 🌶️🔥(Plastic Noodles Challenge)",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=g4Nf4ATcaQk",
+        "views": 19415429
+      },
+      "runnersUp": [
+        {
+          "food": "Pesto Pasta",
+          "views": 7769105
+        },
+        {
+          "food": "Burrito",
+          "views": 4762741
+        }
+      ]
+    },
+    {
+      "day": 216,
+      "date": "2026-06-18",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 1,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 217,
+      "date": "2026-06-19",
+      "food": "Bacon",
+      "views": 4603700,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Bacon🥓 vs Buldak Sauce🔥",
+        "channel": "BiteMarket",
+        "url": "https://www.youtube.com/watch?v=ssAiGSoiAKY",
+        "views": 4603700
+      },
+      "runnersUp": [
+        {
+          "food": "Asian Desserts",
+          "views": 2195382
+        },
+        {
+          "food": "Tteokbokki",
+          "views": 935061
+        }
+      ]
+    },
+    {
+      "day": 218,
+      "date": "2026-06-20",
+      "food": "Mango",
+      "views": 11438191,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "XXL Viral Mango Mukbang #shorts",
+        "channel": "Catherine.desserts",
+        "url": "https://www.youtube.com/watch?v=OntFtkvA0T0",
+        "views": 11438191
+      },
+      "runnersUp": [
+        {
+          "food": "Black Bean Noodles",
+          "views": 2908604
+        },
+        {
+          "food": "Cake",
+          "views": 2586222
+        }
+      ]
+    },
+    {
+      "day": 219,
+      "date": "2026-06-21",
+      "food": "Ice Cream",
+      "views": 7773387,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Let’s try my pregnancy cravings🍦🍫 #food #eating #mukbang #asmr #viral",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=VVL5h4f8D1c",
+        "views": 7773387
+      },
+      "runnersUp": [
+        {
+          "food": "McDonald's",
+          "views": 1616237
+        },
+        {
+          "food": "Sushi Burrito",
+          "views": 1555418
+        }
+      ]
+    },
+    {
+      "day": 220,
+      "date": "2026-06-22",
+      "food": "Seafood Boil",
+      "views": 4005922,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Giant King Crab Mukbang 🦀 Seafood Boil Mukbang #mukbang #asmr #seafood #seafoodboil",
+        "channel": "Kie Eats",
+        "url": "https://www.youtube.com/watch?v=M_N1X94XS4c",
+        "views": 4005922
+      },
+      "runnersUp": [
+        {
+          "food": "Burger",
+          "views": 2519607
+        },
+        {
+          "food": "Spicy Braised Seafood",
+          "views": 754198
+        }
+      ]
+    },
+    {
+      "day": 221,
+      "date": "2026-06-23",
+      "food": "Chili Peppers",
+      "views": 55711685,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Very Spicy Onion,Chilli Rice Eating #mukbang #asmr #shortvideo #shorts #viralshort #viral #short",
+        "channel": "RumonEats",
+        "url": "https://www.youtube.com/watch?v=0u-XcQEHQnI",
+        "views": 55711685
+      },
+      "runnersUp": [
+        {
+          "food": "Burger",
+          "views": 2275033
+        },
+        {
+          "food": "Garlic",
+          "views": 1549305
+        }
+      ]
+    },
+    {
+      "day": 222,
+      "date": "2026-06-24",
+      "food": "Mochi",
+      "views": 2365681,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Don’t eat the poison mochi race eating challenge! #food #eating #mukbang #icecream #dessert",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=4DDnEJwBi4U",
+        "views": 2365681
+      },
+      "runnersUp": [
+        {
+          "food": "Spicy Braised Seafood",
+          "views": 1032207
+        }
+      ]
+    },
+    {
+      "day": 223,
+      "date": "2026-06-25",
+      "food": "Burrito",
+      "views": 5340870,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "Taco Bell Volcano Sauce Burrito Is Absolutely INSANE 🌋🌯 ASMR Mukbang #foodasmr #foodie #food #shorts",
+        "channel": "Taco Bell Asmr",
+        "url": "https://www.youtube.com/watch?v=FPPnrvnovL4",
+        "views": 5340870
+      },
+      "runnersUp": [
+        {
+          "food": "Snacks",
+          "views": 3064831
+        },
+        {
+          "food": "Buldak Noodles",
+          "views": 1398371
+        }
+      ]
+    },
+    {
+      "day": 224,
+      "date": "2026-06-26",
+      "food": "Chili Peppers",
+      "views": 20120047,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Very Spicy Chilli,Rice Eating #mukbang #asmr #shortvideo #shorts #viralshort #viral #food #short",
+        "channel": "RumonEats",
+        "url": "https://www.youtube.com/watch?v=AZZu0dusYZU",
+        "views": 20120047
+      },
+      "runnersUp": [
+        {
+          "food": "Kimchi Jjigae",
+          "views": 538748
+        },
+        {
+          "food": "Sausage",
+          "views": 508934
+        }
+      ]
+    },
+    {
+      "day": 225,
+      "date": "2026-06-27",
+      "food": "Buldak Sauce",
+      "views": 1637731,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "7ELEVEn Timewatch Mukbang (Part 6) 🎰 🎲: Spicy Buldak Sauce Challenge",
+        "channel": "RealGojo eats",
+        "url": "https://www.youtube.com/watch?v=Uj3qwb5pr1Y",
+        "views": 1637731
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 1356318
+        },
+        {
+          "food": "Emoji Food",
+          "views": 1020465
+        }
+      ]
+    },
+    {
+      "day": 226,
+      "date": "2026-06-28",
+      "food": "Rice Paper",
+      "views": 15639175,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Rice Paper📄 #challenge #mukbang  #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=Sp6GP3ZAMXQ",
+        "views": 15639175
+      },
+      "runnersUp": [
+        {
+          "food": "Oreos",
+          "views": 4867692
+        },
+        {
+          "food": "Asian Desserts",
+          "views": 1854749
+        }
+      ]
+    },
+    {
+      "day": 227,
+      "date": "2026-06-29",
+      "food": "Buldak Sauce",
+      "views": 3861654,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Ranch🩵 vs Buldak🌶️ #mukbang #food",
+        "channel": "BiteMarket",
+        "url": "https://www.youtube.com/watch?v=1m9BKjHTrzY",
+        "views": 3861654
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 228,
+      "date": "2026-06-30",
+      "food": "Onion",
+      "views": 91192523,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Very Spicy Onion,Cucumber,Rice Eating #mukbang #asmr #shortvideo #shorts #viralshort #viral #food",
+        "channel": "RumonEats",
+        "url": "https://www.youtube.com/watch?v=zZ5-w-f7TY4",
+        "views": 91192523
+      },
+      "runnersUp": [
+        {
+          "food": "Noodles",
+          "views": 14486495
+        },
+        {
+          "food": "Abalone",
+          "views": 9644279
+        }
+      ]
+    },
+    {
+      "day": 229,
+      "date": "2026-07-01",
+      "food": "Buldak Pasta",
+      "views": 16631716,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "The Best Tomato Buldak Pasta Recipe #asmrfood #mukbang",
+        "channel": "Hailey Kim",
+        "url": "https://www.youtube.com/watch?v=Z0Z_d2qOeY0",
+        "views": 16631716
+      },
+      "runnersUp": [
+        {
+          "food": "Costco Samples",
+          "views": 2124223
+        },
+        {
+          "food": "Spam",
+          "views": 965290
+        }
+      ]
+    },
+    {
+      "day": 230,
+      "date": "2026-07-02",
+      "food": "Buldak Noodles",
+      "views": 27875622,
+      "videoCount": 2,
+      "videosThatDay": 8,
+      "topVideo": {
+        "title": "Spicy Buldak🔥  #challenge #mukbang #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=sp9nMVkZbbs",
+        "views": 22033733
+      },
+      "runnersUp": [
+        {
+          "food": "Fish",
+          "views": 10477420
+        },
+        {
+          "food": "Chocolate Chip Crisps",
+          "views": 8054791
+        }
+      ]
+    },
+    {
+      "day": 231,
+      "date": "2026-07-03",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 0,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 232,
+      "date": "2026-07-04",
+      "food": "Cheetos",
+      "views": 8613720,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Cheetos vs Blue Takis #challenge #mukbang #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=OXw-KNVslP8",
+        "views": 8613720
+      },
+      "runnersUp": [
+        {
+          "food": "Dessert",
+          "views": 3266677
+        }
+      ]
+    },
+    {
+      "day": 233,
+      "date": "2026-07-05",
+      "food": "Peach Mango Pie",
+      "views": 1240765,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "peach mango pie is my favorite #jollibee #friedchicken #crunchy #mukbang #fypシ゚viral",
+        "channel": "selenaeats2much",
+        "url": "https://www.youtube.com/watch?v=v15H31djtKk",
+        "views": 1240765
+      },
+      "runnersUp": [
+        {
+          "food": "Mochi Roll",
+          "views": 1038991
+        }
+      ]
+    },
+    {
+      "day": 234,
+      "date": "2026-07-06",
+      "food": "Pastries",
+      "views": 1687373,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Trying the most expensive beautiful pastries in the world… #food #eating #mukbang #dessert",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=fRMbnT7zvnc",
+        "views": 1687373
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 235,
+      "date": "2026-07-07",
+      "food": "Cheese",
+      "views": 8972396,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "GIANT Cheese vs Boiling Oil!🧀🔥",
+        "channel": "BiteMarket",
+        "url": "https://www.youtube.com/watch?v=JhKHhnt0Mqo",
+        "views": 8972396
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 3576702
+        },
+        {
+          "food": "Milk",
+          "views": 3293925
+        }
+      ]
+    },
+    {
+      "day": 236,
+      "date": "2026-07-08",
+      "food": "Burger",
+      "views": 2822249,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "When Asian mom gets hungry and can’t wait to go home… #food #eating #mukbang #burger #chicken",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=ENeTe6CCLco",
+        "views": 2822249
+      },
+      "runnersUp": [
+        {
+          "food": "Desserts",
+          "views": 1995208
+        },
+        {
+          "food": "McDonald's",
+          "views": 1297738
+        }
+      ]
+    },
+    {
+      "day": 237,
+      "date": "2026-07-09",
+      "food": "Bibimbap",
+      "views": 2585370,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Not my Asian mom making her $700 bibimbap for breakfast… #food #eating #mukbang #shorts",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=iINLkdKQwMU",
+        "views": 2585370
+      },
+      "runnersUp": [
+        {
+          "food": "Hot Chicken",
+          "views": 1474552
+        }
+      ]
+    },
+    {
+      "day": 238,
+      "date": "2026-07-10",
+      "food": "Mozzarella Sticks",
+      "views": 4613172,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "cheese pull every single time @c@chilischilis #tripledipper #mozzarella #mukbang #fypシ゚viral",
+        "channel": "selenaeats2much",
+        "url": "https://www.youtube.com/watch?v=Eecj88hYaiY",
+        "views": 4613172
+      },
+      "runnersUp": [
+        {
+          "food": "Cake",
+          "views": 3776734
+        },
+        {
+          "food": "Fast Food",
+          "views": 1454833
+        }
+      ]
+    },
+    {
+      "day": 239,
+      "date": "2026-07-11",
+      "food": "Onion",
+      "views": 59889706,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Very Spicy Onion,Chilli,Rice Eating #asmr #mukbang #shortvideo #shorts #viralshorts #food #viral",
+        "channel": "RumonEats",
+        "url": "https://www.youtube.com/watch?v=NrG9uUJLyR4",
+        "views": 59889706
+      },
+      "runnersUp": [
+        {
+          "food": "Oysters",
+          "views": 2059129
+        },
+        {
+          "food": "King Crab",
+          "views": 1526021
+        }
+      ]
+    },
+    {
+      "day": 240,
+      "date": "2026-07-12",
+      "food": "Ice Cream",
+      "views": 8298397,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Let’s eat candy bar ice cream!!! #mukbang #icecream #asmr",
+        "channel": "The Taurus Foodie",
+        "url": "https://www.youtube.com/watch?v=zXxMU8JNhig",
+        "views": 8298397
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 241,
+      "date": "2026-07-13",
+      "food": "Spicy Noodles",
+      "views": 22260179,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Spicy Noodle vs. Movie Intro 🔥🍜 IB @BayashiTV_ @Izuイズ",
+        "channel": "BiteFlix",
+        "url": "https://www.youtube.com/watch?v=B9wBYLFp-LA",
+        "views": 22260179
+      },
+      "runnersUp": [
+        {
+          "food": "Swedish Candy",
+          "views": 11646942
+        },
+        {
+          "food": "Cheese",
+          "views": 2124882
+        }
+      ]
+    },
+    {
+      "day": 242,
+      "date": "2026-07-14",
+      "food": "Boiled Eggs",
+      "views": 27725569,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Boiled Egg Challenge #mukbang #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=BeufG7KuiNI",
+        "views": 27725569
+      },
+      "runnersUp": [
+        {
+          "food": "Asian Food",
+          "views": 3141429
+        },
+        {
+          "food": "Chicken Wings",
+          "views": 1025444
+        }
+      ]
+    },
+    {
+      "day": 243,
+      "date": "2026-07-15",
+      "food": "Chinese Food",
+      "views": 2015267,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Solo Lunch At New World Chinese #food #vlog #solo #mukbang #pov",
+        "channel": "Dominic POVs",
+        "url": "https://www.youtube.com/watch?v=hVWhNVBXZ5k",
+        "views": 2015267
+      },
+      "runnersUp": [
+        {
+          "food": "Seafood Boil",
+          "views": 1771514
+        },
+        {
+          "food": "Fruit Desserts",
+          "views": 1537293
+        }
+      ]
+    },
+    {
+      "day": 244,
+      "date": "2026-07-16",
+      "food": "Buldak Noodles",
+      "views": 9278389,
+      "videoCount": 2,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Buldak vs Cheese #challenge #mukbang #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=ZzpsX_dEPss",
+        "views": 8647282
+      },
+      "runnersUp": [
+        {
+          "food": "Cake",
+          "views": 7056669
+        },
+        {
+          "food": "Fried Chicken",
+          "views": 841551
+        }
+      ]
+    },
+    {
+      "day": 245,
+      "date": "2026-07-17",
+      "food": "Desserts",
+      "views": 3542750,
+      "videoCount": 2,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Desserts mukbang",
+        "channel": "Asmr food ",
+        "url": "https://www.youtube.com/watch?v=wEnb0Xo6luI",
+        "views": 2405879
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 567537
+        }
+      ]
+    },
+    {
+      "day": 246,
+      "date": "2026-07-18",
+      "food": "Chocolate",
+      "views": 8103444,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Let’s eat my pregnancy cravings… #food #eating #mukbang #chocolate #asmr",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=M5WFrn7doko",
+        "views": 8103444
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 247,
+      "date": "2026-07-19",
+      "food": "Jalapeño Poppers",
+      "views": 2716940,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Bacon Wrapped Jalapeños Stuffed with Cream Cheese & Takis!!! #mukbang #asmr #takis",
+        "channel": "The Taurus Foodie",
+        "url": "https://www.youtube.com/watch?v=HUwCkR-qDks",
+        "views": 2716940
+      },
+      "runnersUp": [
+        {
+          "food": "Pizza",
+          "views": 2581530
+        }
+      ]
+    },
+    {
+      "day": 248,
+      "date": "2026-07-20",
+      "food": "Hamburger Helper",
+      "views": 2183647,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Best Hamburger Helper? #hamburger #hamburgerhelper #mukbang",
+        "channel": "James Kibs",
+        "url": "https://www.youtube.com/watch?v=nqIxcwPrLZQ",
+        "views": 2183647
+      },
+      "runnersUp": [
+        {
+          "food": "Desserts",
+          "views": 1806080
+        }
+      ]
+    },
+    {
+      "day": 249,
+      "date": "2026-07-21",
+      "food": "Seafood Boil",
+      "views": 5117951,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Giant King Crab 🦀 Seafood Boil Mukbang 🦞🦐🍤🦀",
+        "channel": "Kie Eats",
+        "url": "https://www.youtube.com/watch?v=Wc_AZN0i-BY",
+        "views": 5117951
+      },
+      "runnersUp": [
+        {
+          "food": "Cereal",
+          "views": 3498282
+        },
+        {
+          "food": "Hot Chicken",
+          "views": 1566395
+        }
+      ]
+    },
+    {
+      "day": 250,
+      "date": "2026-07-22",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 3,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 251,
+      "date": "2026-07-23",
+      "food": "Corn Dog",
+      "views": 31910354,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "Spicy Corndog🚨#challenge #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=q490oFapnr0",
+        "views": 31910354
+      },
+      "runnersUp": [
+        {
+          "food": "Mac and Cheese",
+          "views": 15051032
+        },
+        {
+          "food": "Eggs",
+          "views": 7060532
+        }
+      ]
+    },
+    {
+      "day": 252,
+      "date": "2026-07-24",
+      "food": "Korean Food",
+      "views": 10051265,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Lunch of ordinary office workers in Korea🇰🇷 #mukbang #korean #seoul #koreanfood #foodie #yummy",
+        "channel": "Hankooktasty",
+        "url": "https://www.youtube.com/watch?v=duz78CrAKEc",
+        "views": 10051265
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 6156432
+        },
+        {
+          "food": "Cheese",
+          "views": 5674090
+        }
+      ]
+    },
+    {
+      "day": 253,
+      "date": "2026-07-25",
+      "food": "Buldak Noodles",
+      "views": 146702843,
+      "videoCount": 2,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Buldak Pasta vs Movie Intro 🔥🍝 IB  @BayashiTV_ @Lionfield",
+        "channel": "BiteFlix",
+        "url": "https://www.youtube.com/watch?v=7Fmh1iPcwpE",
+        "views": 135151401
+      },
+      "runnersUp": [
+        {
+          "food": "Noodles",
+          "views": 7762013
+        },
+        {
+          "food": "Groceries",
+          "views": 1613178
+        }
+      ]
+    },
+    {
+      "day": 254,
+      "date": "2026-07-26",
+      "food": "Buldak Noodles",
+      "views": 37866885,
+      "videoCount": 2,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Cheese Buldak #challenge #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=cDpcrGVg2e8",
+        "views": 22337171
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 255,
+      "date": "2026-07-27",
+      "food": "Buldak Noodles",
+      "views": 28744880,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Buldak vs Ramen 1% - 1,000% 🔥🔥🔥",
+        "channel": "BiteFlix",
+        "url": "https://www.youtube.com/watch?v=4jAY14B8Vpw",
+        "views": 28744880
+      },
+      "runnersUp": [
+        {
+          "food": "Oreo Desserts",
+          "views": 5637323
+        }
+      ]
+    },
+    {
+      "day": 256,
+      "date": "2026-07-28",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 2,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 257,
+      "date": "2026-07-29",
+      "food": "Fried Chicken",
+      "views": 9441164,
+      "videoCount": 2,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Dave's Hot Chicken vs Raising Cane's: Which One's Better? 🍗",
+        "channel": "SoSo Adventures",
+        "url": "https://www.youtube.com/watch?v=pTENB-nPOLA",
+        "views": 6159302
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 258,
+      "date": "2026-07-30",
+      "food": "Onion",
+      "views": 40894473,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Very Spicy 3 Picec Big Onion,Rice Eating #asmr #mukbang #shortvideo #viralvideo #shorts #viralshorts",
+        "channel": "RumonEats",
+        "url": "https://www.youtube.com/watch?v=s31Aq5OHUVo",
+        "views": 40894473
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 16732506
+        },
+        {
+          "food": "Mango Juice",
+          "views": 12612456
+        }
+      ]
+    },
+    {
+      "day": 259,
+      "date": "2026-07-31",
+      "food": "Buldak Noodles",
+      "views": 21573326,
+      "videoCount": 2,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Gugu Gaga Penguin Buldak Noodles Mukbang by Size lol / Roblox Noob",
+        "channel": "짱웃긴만화 zzangtoon",
+        "url": "https://www.youtube.com/watch?v=GQ3nljBVsAs",
+        "views": 16919603
+      },
+      "runnersUp": [
+        {
+          "food": "Korean BBQ",
+          "views": 2624268
+        },
+        {
+          "food": "Ramen",
+          "views": 2369162
+        }
+      ]
+    },
+    {
+      "day": 260,
+      "date": "2026-08-01",
+      "food": "Fried Chicken",
+      "views": 6450508,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "Can you hear the crunch? Spicy Chicken & Noodles ASMR 🔊🍗 #shorts #foodie",
+        "channel": "Foods Vibes ",
+        "url": "https://www.youtube.com/watch?v=eZC1xzRbhOQ",
+        "views": 6450508
+      },
+      "runnersUp": [
+        {
+          "food": "Chicken Tenders",
+          "views": 2606559
+        },
+        {
+          "food": "Buldak Noodles",
+          "views": 709636
+        }
+      ]
+    },
+    {
+      "day": 261,
+      "date": "2026-08-02",
+      "food": "Chinese Food",
+      "views": 4374,
+      "videoCount": 2,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "🥢 এত মজার চাইনিজ খাবার আগে কখনো খাইনি! 🤤 | Mukbang",
+        "channel": "VENOM TG",
+        "url": "https://www.youtube.com/watch?v=nTz5ozXGzrs",
+        "views": 2494
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 262,
+      "date": "2026-08-03",
+      "food": "Butter Cake",
+      "views": 7229417,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Let’s eat my pregnancy cravings… #food #eating #mukbang #butter #cake",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=HEhKA2R5nlY",
+        "views": 7229417
+      },
+      "runnersUp": [
+        {
+          "food": "Burgers",
+          "views": 489056
+        }
+      ]
+    },
+    {
+      "day": 263,
+      "date": "2026-08-04",
+      "food": "Raw Crab",
+      "views": 2728806,
+      "videoCount": 1,
+      "videosThatDay": 9,
+      "topVideo": {
+        "title": "Korean Home Meal ASMR 🦀 Raw Crabs, Rice & Egg Mukbang 🤤",
+        "channel": "Joy Bites",
+        "url": "https://www.youtube.com/watch?v=F1S4ZP_5Exs",
+        "views": 2728806
+      },
+      "runnersUp": [
+        {
+          "food": "Burrito",
+          "views": 1362922
+        },
+        {
+          "food": "Butter",
+          "views": 988760
+        }
+      ]
+    },
+    {
+      "day": 264,
+      "date": "2026-08-05",
+      "food": "Seafood Boil",
+      "views": 1880705,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "USA Girl's Spicy Seafood Ramen Boil Mukbang 🍜🦞🔥 | Viral ASMR Food Eating Show",
+        "channel": "Foods Vibes ",
+        "url": "https://www.youtube.com/watch?v=_XhTv4Fipvo",
+        "views": 1880705
+      },
+      "runnersUp": [
+        {
+          "food": "Pizza",
+          "views": 597024
+        },
+        {
+          "food": "Convenience Store Food",
+          "views": 475676
+        }
+      ]
+    },
+    {
+      "day": 265,
+      "date": "2026-08-06",
+      "food": "Burgers",
+      "views": 1169236,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Is In-N-Out better? #innout #shakeshack #burger #mukbang #fypシ゚viral",
+        "channel": "selenaeats2much",
+        "url": "https://www.youtube.com/watch?v=2FWMAM8_SQE",
+        "views": 1169236
+      },
+      "runnersUp": [
+        {
+          "food": "Noodles",
+          "views": 787
+        }
+      ]
+    },
+    {
+      "day": 266,
+      "date": "2026-08-07",
+      "food": "Fried Chicken",
+      "views": 7037872,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "What‘s your best sauce? #mukbang #challenge #chicken #koreanfood",
+        "channel": "Bite or Dare",
+        "url": "https://www.youtube.com/watch?v=xfmk45VMj4U",
+        "views": 7037872
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 267,
+      "date": "2026-08-08",
+      "food": "Buldak Noodles",
+      "views": 18901269,
+      "videoCount": 2,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "1% to 100% Giant Carbo BULDAK Mukbang!🍜🤯",
+        "channel": "RealGojo eats",
+        "url": "https://www.youtube.com/watch?v=4qPp1QmHk0A",
+        "views": 16517722
+      },
+      "runnersUp": [
+        {
+          "food": "Black Bean Noodles",
+          "views": 2208207
+        },
+        {
+          "food": "Tofu Pasta",
+          "views": 1342744
+        }
+      ]
+    },
+    {
+      "day": 268,
+      "date": "2026-08-09",
+      "food": "Buldak Noodles",
+      "views": 17823049,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Random Buldak Challenge #mukbang #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=DusYgzmKtqI",
+        "views": 17823049
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 269,
+      "date": "2026-08-10",
+      "food": "Sushi",
+      "views": 3416033,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Secretly eating a small snack at midnight be like… #food #eating #mukbang #sushi #chicken",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=74_vv3X5Uz0",
+        "views": 3416033
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 2108771
+        }
+      ]
+    },
+    {
+      "day": 270,
+      "date": "2026-08-11",
+      "food": "Pasta",
+      "views": 27257635,
+      "videoCount": 1,
+      "videosThatDay": 8,
+      "topVideo": {
+        "title": "Pasta Family vs Hungry Human 🫣 #mukbang #food #pasta",
+        "channel": "Bite or Dare",
+        "url": "https://www.youtube.com/watch?v=1TarQ5yo5oY",
+        "views": 27257635
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 9450390
+        },
+        {
+          "food": "Noodles",
+          "views": 5543997
+        }
+      ]
+    },
+    {
+      "day": 271,
+      "date": "2026-08-12",
+      "food": "Noodles",
+      "views": 38874285,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "1s vs 100h 🔥When Do Plastic Noodles Become Perfect?",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=B8Afu5NeeFw",
+        "views": 38874285
+      },
+      "runnersUp": [
+        {
+          "food": "Gummies",
+          "views": 3125370
+        },
+        {
+          "food": "Fried Chicken",
+          "views": 2807819
+        }
+      ]
+    },
+    {
+      "day": 272,
+      "date": "2026-08-13",
+      "food": "Fried Chicken",
+      "views": 5348732,
+      "videoCount": 2,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "KFC Sweet Chicken Mukbang - around the world mukbang #mukbang   #food  #asmr",
+        "channel": "Third Fork",
+        "url": "https://www.youtube.com/watch?v=gu9XfFPjDK4",
+        "views": 4413187
+      },
+      "runnersUp": [
+        {
+          "food": "Desserts",
+          "views": 4134892
+        },
+        {
+          "food": "Ramen",
+          "views": 3306624
+        }
+      ]
+    },
+    {
+      "day": 273,
+      "date": "2026-08-14",
+      "food": "Noodles",
+      "views": 1838911,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "When the portion sizes are too small… #food #eating #mukbang #noodles",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=72Tqjxf51dc",
+        "views": 1838911
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 274,
+      "date": "2026-08-15",
+      "food": "Burger",
+      "views": 17722705,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "Eat Spicy Food with me and my brother...🍔🥵 #shorts",
+        "channel": "Crispi Queen",
+        "url": "https://www.youtube.com/watch?v=FfPAkhchEvg",
+        "views": 17722705
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 7810098
+        },
+        {
+          "food": "Candy",
+          "views": 5529341
+        }
+      ]
+    },
+    {
+      "day": 275,
+      "date": "2026-08-16",
+      "food": "Spam",
+      "views": 1584924,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "What’s The Best Spam? #spam #foodie #mukbang",
+        "channel": "James Kibs",
+        "url": "https://www.youtube.com/watch?v=L02hS5V5LOI",
+        "views": 1584924
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 276,
+      "date": "2026-08-17",
+      "food": "Fried Chicken",
+      "views": 4051993,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Raising Cane’s Random Bite Challenge🤤🤤🤤 #food #mukbang #challenge",
+        "channel": "IamfromKorea",
+        "url": "https://www.youtube.com/watch?v=oXGEP-8hHlE",
+        "views": 4051993
+      },
+      "runnersUp": [
+        {
+          "food": "Pacific Saury Stew",
+          "views": 2851460
+        },
+        {
+          "food": "Desserts",
+          "views": 1991909
+        }
+      ]
+    },
+    {
+      "day": 277,
+      "date": "2026-08-18",
+      "food": "Buldak Noodles",
+      "views": 18832151,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "ZOEY'S FIRE NOODLE MUKBANG 🍜",
+        "channel": "Big Marvel",
+        "url": "https://www.youtube.com/watch?v=ZePf9gra2zI",
+        "views": 18832151
+      },
+      "runnersUp": [
+        {
+          "food": "Tacos",
+          "views": 3427353
+        },
+        {
+          "food": "Potatoes",
+          "views": 3044934
+        }
+      ]
+    },
+    {
+      "day": 278,
+      "date": "2026-08-19",
+      "food": "Hot Dog",
+      "views": 10725127,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "1% to 100% Giant Hot Dog BULDAK Sauce Mukbang! 🌭🔥",
+        "channel": "RealGojo eats",
+        "url": "https://www.youtube.com/watch?v=Vvvdnznc-II",
+        "views": 10725127
+      },
+      "runnersUp": [
+        {
+          "food": "Mango",
+          "views": 10421659
+        },
+        {
+          "food": "Pastries",
+          "views": 7155141
+        }
+      ]
+    },
+    {
+      "day": 279,
+      "date": "2026-08-20",
+      "food": "Chicken Wings",
+      "views": 6323186,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Wingstop Random Bite Challenge🤯🤯🤤🤤 #food #mukbang #challenge",
+        "channel": "IamfromKorea",
+        "url": "https://www.youtube.com/watch?v=3JrlI41A6Tw",
+        "views": 6323186
+      },
+      "runnersUp": [
+        {
+          "food": "Hot Pockets",
+          "views": 3589570
+        }
+      ]
+    },
+    {
+      "day": 280,
+      "date": "2026-08-21",
+      "food": "Buldak Noodles",
+      "views": 24417112,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "1000% Buldak Challenge ALONE 💀💀🤤",
+        "channel": "BiteFlix",
+        "url": "https://www.youtube.com/watch?v=6jaXkpaitO8",
+        "views": 24417112
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 6971579
+        },
+        {
+          "food": "Pastries",
+          "views": 1618256
+        }
+      ]
+    },
+    {
+      "day": 281,
+      "date": "2026-08-22",
+      "food": "Buldak Noodles",
+      "views": 633222,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "GIANT Spicy Buldak Feast… Then a WITCH Appeared! 🔥 | ASMR MUKBANG",
+        "channel": "HUBA후바",
+        "url": "https://www.youtube.com/watch?v=hXg-Ur1x708",
+        "views": 633222
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 282,
+      "date": "2026-08-23",
+      "food": "Cheetos",
+      "views": 9748639,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Cheese Cheetos🔥 #challenge #mukbang #stoneychoi",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=FJUEDb4MUmo",
+        "views": 9748639
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 8899210
+        },
+        {
+          "food": "Spicy Noodles",
+          "views": 3203839
+        }
+      ]
+    },
+    {
+      "day": 283,
+      "date": "2026-08-24",
+      "food": "Seafood Boil",
+      "views": 5586592,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Let’s eat a mini onion boil… #food #eating #mukbang #seafood #asmr",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=15-G5CLA_aM",
+        "views": 5586592
+      },
+      "runnersUp": [
+        {
+          "food": "Pork Curry",
+          "views": 982157
+        }
+      ]
+    },
+    {
+      "day": 284,
+      "date": "2026-08-25",
+      "food": "Burrito",
+      "views": 12240401,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Giant Burrito random Bite Challenge🤤🤤 #food #mukbang #challenge",
+        "channel": "IamfromKorea",
+        "url": "https://www.youtube.com/watch?v=eUAfesJEQsQ",
+        "views": 12240401
+      },
+      "runnersUp": [
+        {
+          "food": "Fast Food",
+          "views": 11803376
+        },
+        {
+          "food": "Honeycomb",
+          "views": 1269362
+        }
+      ]
+    },
+    {
+      "day": 285,
+      "date": "2026-08-26",
+      "food": "Candy",
+      "views": 1437007,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Unboxing Fanfare Ice Cream Marshmallow Candy Jelly Gummy ASMR Food Challenge Mukbang",
+        "channel": "Im dotori",
+        "url": "https://www.youtube.com/watch?v=wfpRRRBMz_U",
+        "views": 1437007
+      },
+      "runnersUp": [
+        {
+          "food": "Pastries",
+          "views": 1024232
+        }
+      ]
+    },
+    {
+      "day": 286,
+      "date": "2026-08-27",
+      "food": "Buldak Noodles",
+      "views": 16407005,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Buldak Chicken vs 5 Countries 🔥🌎",
+        "channel": "BiteMarket",
+        "url": "https://www.youtube.com/watch?v=S4Pj8E3nptE",
+        "views": 16407005
+      },
+      "runnersUp": [
+        {
+          "food": "Tteokbokki",
+          "views": 7345839
+        },
+        {
+          "food": "Ramen",
+          "views": 4277868
+        }
+      ]
+    },
+    {
+      "day": 287,
+      "date": "2026-08-28",
+      "food": "Desserts",
+      "views": 4450385,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "Dessert day in Korea🇰🇷 #mukbang #korean #korea #seoul #foodie #yummy",
+        "channel": "Hankooktasty",
+        "url": "https://www.youtube.com/watch?v=TZO-xh9GtZg",
+        "views": 4450385
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 3982031
+        },
+        {
+          "food": "Spicy Noodles",
+          "views": 2093179
+        }
+      ]
+    },
+    {
+      "day": 288,
+      "date": "2026-08-29",
+      "food": "Fried Chicken",
+      "views": 4895678,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "10x spicy hot chicken race eating challenge… #food #eating #mukbang #challenge #asmr",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=6fCHX-7jOsI",
+        "views": 4895678
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 289,
+      "date": "2026-08-30",
+      "food": "Fried Rice",
+      "views": 3906055,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Very Spicy Egg Fish Fry Rice Eating #asmr #mukbang #shortvideo #viralvideo #shorts #viralshorts #eat",
+        "channel": "RumonEats",
+        "url": "https://www.youtube.com/watch?v=7h0SIdrudVs",
+        "views": 3906055
+      },
+      "runnersUp": [
+        {
+          "food": "Spicy Noodles",
+          "views": 2682060
+        },
+        {
+          "food": "Fast Food",
+          "views": 2321034
+        }
+      ]
+    },
+    {
+      "day": 290,
+      "date": "2026-08-31",
+      "food": "Ice Cream",
+      "views": 1073532,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "GIANT ICECREAM PLATTER MUKBANG after GETTING WHOOPED BY MOM ",
+        "channel": "Crispi Queen",
+        "url": "https://www.youtube.com/watch?v=m-V0mcCc4-I",
+        "views": 1073532
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 291,
+      "date": "2026-09-01",
+      "food": "Buldak Noodles",
+      "views": 10391455,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Buldak vs Cheese #challenge #mukbang #eating",
+        "channel": "Dajonghan",
+        "url": "https://www.youtube.com/watch?v=C1JxaQ4I1rM",
+        "views": 10391455
+      },
+      "runnersUp": [
+        {
+          "food": "Ramen",
+          "views": 3381251
+        }
+      ]
+    },
+    {
+      "day": 292,
+      "date": "2026-09-02",
+      "food": "Buldak Noodles",
+      "views": 7478295,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "1% to 100% Giant 2X Spicy BULDAK Mukbang!🍜🤯",
+        "channel": "RealGojo eats",
+        "url": "https://www.youtube.com/watch?v=wWaXYymEl1k",
+        "views": 7478295
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 4875970
+        },
+        {
+          "food": "Enoki Mushrooms",
+          "views": 4796819
+        }
+      ]
+    },
+    {
+      "day": 293,
+      "date": "2026-09-03",
+      "food": "Ice Cream",
+      "views": 16262078,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "When Asian mom lets you eat only one cup of ice cream… #food #eating #mukbang #EasyRecipe #dessert",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=HTECj4E6UgE",
+        "views": 16262078
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 13406606
+        },
+        {
+          "food": "Fried Chicken",
+          "views": 983157
+        }
+      ]
+    },
+    {
+      "day": 294,
+      "date": "2026-09-04",
+      "food": "Fried Chicken",
+      "views": 2614588,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "2x spicy korean chicken leg eating #asmr #mukbang #food #spicynoodles",
+        "channel": "yumiiiii",
+        "url": "https://www.youtube.com/watch?v=xJB_rn9PSu8",
+        "views": 2614588
+      },
+      "runnersUp": [
+        {
+          "food": "Cheese",
+          "views": 979591
+        }
+      ]
+    },
+    {
+      "day": 295,
+      "date": "2026-09-05",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 1,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 296,
+      "date": "2026-09-06",
+      "food": "Pasta",
+      "views": 5262828,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "NEVER ENDING PASTA AT OLIVE GARDEN MUKBANG #mukbang #olivegarden #minivlog #eatwithme",
+        "channel": "complanie",
+        "url": "https://www.youtube.com/watch?v=XTrFqEuiBbg",
+        "views": 5262828
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 3947781
+        },
+        {
+          "food": "Uncrustables",
+          "views": 2451314
+        }
+      ]
+    },
+    {
+      "day": 297,
+      "date": "2026-09-07",
+      "food": "Spicy Noodles",
+      "views": 112024140,
+      "videoCount": 2,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "RUMI’S SPICY NOODLES MUKBANG 🍜 #KPOPDEMONHUNTERS",
+        "channel": "Big Marvel",
+        "url": "https://www.youtube.com/watch?v=s6IJ2700DQs",
+        "views": 61549849
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 7170478
+        }
+      ]
+    },
+    {
+      "day": 298,
+      "date": "2026-09-08",
+      "food": "Seafood Boil",
+      "views": 1943220,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Fanum & Ray Drunk Seafood Boil MUKBANG!😂",
+        "channel": "Fanum Live",
+        "url": "https://www.youtube.com/watch?v=MkBB3cL5tDs",
+        "views": 1943220
+      },
+      "runnersUp": [
+        {
+          "food": "Salmon",
+          "views": 1675994
+        },
+        {
+          "food": "Spicy Noodles",
+          "views": 1598048
+        }
+      ]
+    },
+    {
+      "day": 299,
+      "date": "2026-09-09",
+      "food": "Spicy Noodles",
+      "views": 31425064,
+      "videoCount": 2,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "RUMI’S SPICY NOODLES MUKBANG 🍜 #KPOP #KPOPDEMONHUNTERS #HUNTRIX",
+        "channel": "Big Marvel",
+        "url": "https://www.youtube.com/watch?v=WAaLa03FIdc",
+        "views": 24899629
+      },
+      "runnersUp": [
+        {
+          "food": "Watermelon",
+          "views": 9523182
+        },
+        {
+          "food": "Hot Pot",
+          "views": 2320009
+        }
+      ]
+    },
+    {
+      "day": 300,
+      "date": "2026-09-10",
+      "food": "Indian Food",
+      "views": 4946996,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Authentic Indian Food, Perfectly Balance🌸 #youtubeshorts #short #asmr #mukbang #eating #vlogaajkal",
+        "channel": "Sanghamitra Dey",
+        "url": "https://www.youtube.com/watch?v=Mq1lyO4mna8",
+        "views": 4946996
+      },
+      "runnersUp": [
+        {
+          "food": "Cheese Fondue",
+          "views": 2935130
+        },
+        {
+          "food": "Sausage",
+          "views": 2773911
+        }
+      ]
+    },
+    {
+      "day": 301,
+      "date": "2026-09-11",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 1,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 302,
+      "date": "2026-09-12",
+      "food": "Sausage",
+      "views": 34773650,
+      "videoCount": 1,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "1% to 100% Giant BULDAK Sausage Mukbang 🌭🔥",
+        "channel": "RealGojo eats",
+        "url": "https://www.youtube.com/watch?v=NkBXOS3XZRY",
+        "views": 34773650
+      },
+      "runnersUp": [
+        {
+          "food": "Candy",
+          "views": 2865851
+        },
+        {
+          "food": "Seafood Tofu Soup",
+          "views": 1053884
+        }
+      ]
+    },
+    {
+      "day": 303,
+      "date": "2026-09-13",
+      "food": "Black Bean Noodles",
+      "views": 1718056,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "🔥 SPICY BLACK BEAN NOODLES 🍜 + ENOKI MUSHROOMS & SEAFOOD | ASMR MUKBANG",
+        "channel": "Joy Bites",
+        "url": "https://www.youtube.com/watch?v=IBMArtx39ag",
+        "views": 1718056
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 874275
+        },
+        {
+          "food": "Pork Curry",
+          "views": 624852
+        }
+      ]
+    },
+    {
+      "day": 304,
+      "date": "2026-09-14",
+      "food": "Buldak Noodles",
+      "views": 4891752,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Buldak Challenge with mom🔥 #korean #mukbang #challenge",
+        "channel": "KoreanFoodGirl | KFG",
+        "url": "https://www.youtube.com/watch?v=IBoXaVksI9k",
+        "views": 4891752
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 305,
+      "date": "2026-09-15",
+      "food": "Mango",
+      "views": 5718009,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Giant dessert mango!🥭 😊 would you try this? #mukbang #asmr #eating",
+        "channel": "Keila Pacheco ",
+        "url": "https://www.youtube.com/watch?v=1upBX9p1POM",
+        "views": 5718009
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 3789714
+        },
+        {
+          "food": "Dubai Chocolate",
+          "views": 455426
+        }
+      ]
+    },
+    {
+      "day": 306,
+      "date": "2026-09-16",
+      "food": "Buldak Noodles",
+      "views": 7095674,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "BULDAK Sauce vs Cheese Mukbang 🌶️🧀",
+        "channel": "RealGojo eats",
+        "url": "https://www.youtube.com/watch?v=GxqpJisTn74",
+        "views": 7095674
+      },
+      "runnersUp": [
+        {
+          "food": "Cheese",
+          "views": 2808989
+        },
+        {
+          "food": "Fried Chicken",
+          "views": 1334927
+        }
+      ]
+    },
+    {
+      "day": 307,
+      "date": "2026-09-17",
+      "food": "Buldak Noodles",
+      "views": 2296689,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Ranking the Best Buldak Mukbang Moments 🌶️🔥 #shorts #spicy #mukbang",
+        "channel": "Nqnja",
+        "url": "https://www.youtube.com/watch?v=Hp46lc9o-s4",
+        "views": 2296689
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 483064
+        },
+        {
+          "food": "Burrito",
+          "views": 376457
+        }
+      ]
+    },
+    {
+      "day": 308,
+      "date": "2026-09-18",
+      "food": "Sausage",
+      "views": 25930495,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "🌶️1% vs 3000% Buldak Kielbasa Challenge🔥",
+        "channel": "BiteFlix",
+        "url": "https://www.youtube.com/watch?v=VaAtj3EnxrE",
+        "views": 25930495
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 8885816
+        },
+        {
+          "food": "Spicy Noodles",
+          "views": 7956632
+        }
+      ]
+    },
+    {
+      "day": 309,
+      "date": "2026-09-19",
+      "food": "Fried Chicken",
+      "views": 17795831,
+      "videoCount": 2,
+      "videosThatDay": 8,
+      "topVideo": {
+        "title": "1 Second vs 100 Hours Fried Chicken 🍗🔥",
+        "channel": "BiteFlix",
+        "url": "https://www.youtube.com/watch?v=6WKinur0YFA",
+        "views": 12206491
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Carbonara",
+          "views": 6730606
+        },
+        {
+          "food": "Eggs",
+          "views": 4373936
+        }
+      ]
+    },
+    {
+      "day": 310,
+      "date": "2026-09-20",
+      "food": "Fried Chicken",
+      "views": 17062152,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "🌶️ Chicken in Buldak: 1 Second vs 100 Hours 🔥",
+        "channel": "BiteFlix",
+        "url": "https://www.youtube.com/watch?v=4lY0I-7ONwQ",
+        "views": 17062152
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 6104629
+        }
+      ]
+    },
+    {
+      "day": 311,
+      "date": "2026-09-21",
+      "food": "Buldak Noodles",
+      "views": 168341482,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Buldak Pasta🍝vs Movie Intro🔥IB:  @BayashiTV_    | Clip:  @LionfieldMusic",
+        "channel": "BiteFlix",
+        "url": "https://www.youtube.com/watch?v=UCNhv8ARea0",
+        "views": 168341482
+      },
+      "runnersUp": [
+        {
+          "food": "Spicy Noodles",
+          "views": 3784125
+        }
+      ]
+    },
+    {
+      "day": 312,
+      "date": "2026-09-22",
+      "food": "Buldak Noodles",
+      "views": 6534120,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Random bites challenge!😋😋 #mukbang #foodchallenge #ramen #takis #buldak #primedrink",
+        "channel": "Ethan Funny Family",
+        "url": "https://www.youtube.com/watch?v=HqEH6GS7Su8",
+        "views": 6534120
+      },
+      "runnersUp": [
+        {
+          "food": "South Indian Breakfast",
+          "views": 2379930
+        }
+      ]
+    },
+    {
+      "day": 313,
+      "date": "2026-09-23",
+      "food": "Frog Eggs",
+      "views": 4080353,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "frog eggs????? #challenge #mukbang",
+        "channel": "Belt man",
+        "url": "https://www.youtube.com/watch?v=0Q3EzX_23pQ",
+        "views": 4080353
+      },
+      "runnersUp": [
+        {
+          "food": "Ice Cream",
+          "views": 3483329
+        }
+      ]
+    },
+    {
+      "day": 314,
+      "date": "2026-09-24",
+      "food": "Burger",
+      "views": 5521927,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "I Tried Every Cursed Burger #burger #fastfood #mukbang",
+        "channel": "James Kibs",
+        "url": "https://www.youtube.com/watch?v=yQslyrLaGAY",
+        "views": 5521927
+      },
+      "runnersUp": [
+        {
+          "food": "Korean Food",
+          "views": 2761592
+        },
+        {
+          "food": "Marshmallows",
+          "views": 2601402
+        }
+      ]
+    },
+    {
+      "day": 315,
+      "date": "2026-09-25",
+      "food": "Fried Chicken",
+      "views": 16995731,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "1% to 100% Giant BULDAK Chicken Mukbang 🍗🔥",
+        "channel": "RealGojo eats",
+        "url": "https://www.youtube.com/watch?v=0Y5GPXzX-xc",
+        "views": 16995731
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 5368808
+        }
+      ]
+    },
+    {
+      "day": 316,
+      "date": "2026-09-26",
+      "food": "Shrimp",
+      "views": 8513632,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Boiling Shrimp 1s vs 1H #mukbang",
+        "channel": "Bite or Dare",
+        "url": "https://www.youtube.com/watch?v=CVx5iuiC81w",
+        "views": 8513632
+      },
+      "runnersUp": [
+        {
+          "food": "Onion And Rice",
+          "views": 4952721
+        },
+        {
+          "food": "Fried Chicken",
+          "views": 2609681
+        }
+      ]
+    },
+    {
+      "day": 317,
+      "date": "2026-09-27",
+      "food": "Buldak Noodles",
+      "views": 10293713,
+      "videoCount": 2,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "10x spicy buldak ramen noodle race eating challenge… #food #eating #mukbang #asmr",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=LYLRFFfqmd8",
+        "views": 7095673
+      },
+      "runnersUp": [
+        {
+          "food": "Chocolate",
+          "views": 9198491
+        },
+        {
+          "food": "Spicy Noodles",
+          "views": 6707849
+        }
+      ]
+    },
+    {
+      "day": 318,
+      "date": "2026-09-28",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 0,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 319,
+      "date": "2026-09-29",
+      "food": "Omurice",
+      "views": 3917945,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "9KG BRAISED PORK OMURICE CHALLENGE #foodchallenge",
+        "channel": "Zermatt Neo",
+        "url": "https://www.youtube.com/watch?v=APpr_S4EvsE",
+        "views": 3917945
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 320,
+      "date": "2026-09-30",
+      "food": "Noodles",
+      "views": 3334930,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "A fantastic combination of noodles, tomatoes, and broccoli! 🤤 #asmr #food #mukbang #eating",
+        "channel": "eatFast",
+        "url": "https://www.youtube.com/watch?v=y8XaiT2JDJw",
+        "views": 3334930
+      },
+      "runnersUp": [
+        {
+          "food": "Candy",
+          "views": 3229028
+        }
+      ]
+    },
+    {
+      "day": 321,
+      "date": "2026-10-01",
+      "food": "Chicken",
+      "views": 13055620,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "$3 Chicken vs $30 Chicken",
+        "channel": "DoubleBite",
+        "url": "https://www.youtube.com/watch?v=NPl6_U_GEXY",
+        "views": 13055620
+      },
+      "runnersUp": [
+        {
+          "food": "Ciki",
+          "views": 3426397
+        },
+        {
+          "food": "Fish Fry",
+          "views": 3219798
+        }
+      ]
+    },
+    {
+      "day": 322,
+      "date": "2026-10-02",
+      "food": "Buldak Noodles",
+      "views": 4080499,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "10x spicy buldak ramen Taco Bell corn dogs race eating challenge… #food #eating #mukbang #asmr",
+        "channel": "Kim&Liz ASMR",
+        "url": "https://www.youtube.com/watch?v=_iOfbEpmyLg",
+        "views": 4080499
+      },
+      "runnersUp": [
+        {
+          "food": "Mozzarella Sticks",
+          "views": 3346582
+        }
+      ]
+    },
+    {
+      "day": 323,
+      "date": "2026-10-03",
+      "food": "Fufu",
+      "views": 2940248,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Fufu and egusi",
+        "channel": "ShhhhImEating",
+        "url": "https://www.youtube.com/watch?v=vaIoLayeEE0",
+        "views": 2940248
+      },
+      "runnersUp": [
+        {
+          "food": "Curry",
+          "views": 2610731
+        },
+        {
+          "food": "Noodles",
+          "views": 2556453
+        }
+      ]
+    },
+    {
+      "day": 324,
+      "date": "2026-10-04",
+      "food": "Ramen",
+      "views": 6052487,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Tiny, Small, Big, GIANT Ghost Pepper RAMEN! 🔥🌶️",
+        "channel": "EncantoBANG",
+        "url": "https://www.youtube.com/watch?v=afrPoi3gDdg",
+        "views": 6052487
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 325,
+      "date": "2026-10-05",
+      "food": "Desserts",
+      "views": 2551285,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Let’s eat the most beautiful desserts in LA… #food #eating #mukbang #cake",
+        "channel": "Kim&Liz Too",
+        "url": "https://www.youtube.com/watch?v=ASp20BP05ZU",
+        "views": 2551285
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 326,
+      "date": "2026-10-06",
+      "food": "Buldak Noodles",
+      "views": 31984539,
+      "videoCount": 3,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "Buldak Pasta🍝 vs. Movie Intro🔥IB:@BayashiTV_ @Lionfield",
+        "channel": "Which Bite",
+        "url": "https://www.youtube.com/watch?v=_sKOgOi_kXM",
+        "views": 19187262
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 3251352
+        },
+        {
+          "food": "Black Licorice",
+          "views": 2263196
+        }
+      ]
+    },
+    {
+      "day": 327,
+      "date": "2026-10-07",
+      "food": "Onion And Rice",
+      "views": 7604574,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Very Spicy Onion,Chilli Rice Eating #asmr #mukbang #shortvideo #viralvideo #shorts #viralshorts",
+        "channel": "RumonEats",
+        "url": "https://www.youtube.com/watch?v=cVFzmOvsnD4",
+        "views": 7604574
+      },
+      "runnersUp": [
+        {
+          "food": "Dumplings",
+          "views": 4734785
+        }
+      ]
+    },
+    {
+      "day": 328,
+      "date": "2026-10-08",
+      "food": "Buldak Noodles",
+      "views": 14673723,
+      "videoCount": 2,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "🔥 5 Bros vs EXTREME Korean Buldak Noodles | Who Can Survive the Heat? 🌶️Spicy challenge  #mukbang",
+        "channel": "Foody Animal ",
+        "url": "https://www.youtube.com/watch?v=7AUjntGHxJ4",
+        "views": 11522924
+      },
+      "runnersUp": [
+        {
+          "food": "Seafood",
+          "views": 6293002
+        },
+        {
+          "food": "Seafood Boil",
+          "views": 3715365
+        }
+      ]
+    },
+    {
+      "day": 329,
+      "date": "2026-10-09",
+      "food": "Ramen",
+      "views": 3303659,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "🌶️ Spicy Ramen Challenge 0% to 999% 🔥",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=J-TzbOKBr7A",
+        "views": 3303659
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 2681475
+        }
+      ]
+    },
+    {
+      "day": 330,
+      "date": "2026-10-10",
+      "food": "Buldak Noodles",
+      "views": 6566795,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Extra spicy noodles vs 5 bros with extra buldak sauce | Spicy challenge at 2 am !  #mukbang #spicy",
+        "channel": "Foody Animal ",
+        "url": "https://www.youtube.com/watch?v=__hSysdpIGM",
+        "views": 6566795
+      },
+      "runnersUp": [
+        {
+          "food": "Ramen",
+          "views": 5757807
+        },
+        {
+          "food": "Onion And Rice",
+          "views": 3786610
+        }
+      ]
+    },
+    {
+      "day": 331,
+      "date": "2026-10-11",
+      "food": "Burrito",
+      "views": 21942417,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "There’s no way @Moonaeats  fit the entire spicy buldak burrito in her mouth @Taaabbbyyy @Moonaeats",
+        "channel": "Thesisterz",
+        "url": "https://www.youtube.com/watch?v=9w0MW1LfsJM",
+        "views": 21942417
+      },
+      "runnersUp": [
+        {
+          "food": "Brownies",
+          "views": 7095538
+        },
+        {
+          "food": "Buldak Noodles",
+          "views": 4427228
+        }
+      ]
+    },
+    {
+      "day": 332,
+      "date": "2026-10-12",
+      "food": "Buldak Noodles",
+      "views": 5432205,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "I am very excited to eat a bucket a bucket of Korean buldak noodles At 2 am  #mukbang #spicy #shorts",
+        "channel": "Foody Animal ",
+        "url": "https://www.youtube.com/watch?v=DdBDjbjoPFA",
+        "views": 5432205
+      },
+      "runnersUp": [
+        {
+          "food": "Pav Bhaji",
+          "views": 3912447
+        }
+      ]
+    },
+    {
+      "day": 333,
+      "date": "2026-10-13",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 0,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 334,
+      "date": "2026-10-14",
+      "food": "Burrito",
+      "views": 3521196,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Taco Bell’s SMALL Burrito Meal Is Actually MASSIVE… 🤯🌯🔥 | Mukbang ASMR #tacobell #mukbang #shorts",
+        "channel": "Taco Bell Asmr",
+        "url": "https://www.youtube.com/watch?v=Q7UbGIOggdE",
+        "views": 3521196
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 3469319
+        },
+        {
+          "food": "Hot Pot",
+          "views": 2127597
+        }
+      ]
+    },
+    {
+      "day": 335,
+      "date": "2026-10-15",
+      "food": "Matcha Cake",
+      "views": 10739476,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Matcha 🍵 #asmr #mukbang #cake #food",
+        "channel": "Kawaii mukss",
+        "url": "https://www.youtube.com/watch?v=W3qZoUYoucU",
+        "views": 10739476
+      },
+      "runnersUp": [
+        {
+          "food": "Frozen Grapes",
+          "views": 7482277
+        }
+      ]
+    },
+    {
+      "day": 336,
+      "date": "2026-10-16",
+      "food": "Chocolate Milk",
+      "views": 2285805,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "1% to 100% Chocolate Milk Mukbang 🥛🍫✨",
+        "channel": "RealGojo eats",
+        "url": "https://www.youtube.com/watch?v=8d-ZJPupYR4",
+        "views": 2285805
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 337,
+      "date": "2026-10-17",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 0,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 338,
+      "date": "2026-10-18",
+      "food": "Candy",
+      "views": 2730122,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "SWEETS FOR HALLOWEEN MUKBANG #mukbang #asmr",
+        "channel": "Lastochka_food",
+        "url": "https://www.youtube.com/watch?v=pEIu4LmtBLU",
+        "views": 2730122
+      },
+      "runnersUp": [
+        {
+          "food": "Mozzarella Sticks",
+          "views": 2136418
+        },
+        {
+          "food": "Pizza",
+          "views": 2101823
+        }
+      ]
+    },
+    {
+      "day": 339,
+      "date": "2026-10-19",
+      "food": "Ice Cream",
+      "views": 19918486,
+      "videoCount": 2,
+      "videosThatDay": 6,
+      "topVideo": {
+        "title": "Tasting homemade coconut ice cream 🥥🌴🍨#asmr #mukbang #recipe #tasting #food",
+        "channel": "Willian Paiva",
+        "url": "https://www.youtube.com/watch?v=iaCorGhB0oc",
+        "views": 15971935
+      },
+      "runnersUp": [
+        {
+          "food": "Mint Food",
+          "views": 12532715
+        },
+        {
+          "food": "Blood Sausage",
+          "views": 4671225
+        }
+      ]
+    },
+    {
+      "day": 340,
+      "date": "2026-10-20",
+      "food": "Dubai Chocolate",
+      "views": 7406399,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "ASMR DUBAI CHOCOLATE, MAGNUM ICE CREAM, MILKA WAFER, CHOCO MARSHMALLOW, DESSERT MASSIVE Eating Sound",
+        "channel": "Stella ASMR",
+        "url": "https://www.youtube.com/watch?v=RRJJGdZCGE0",
+        "views": 7406399
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 341,
+      "date": "2026-10-21",
+      "food": "Kebab",
+      "views": 3332946,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Trying Lucknow's Most Viral Tunday Kebab!!!",
+        "channel": "The Indian Mukbanger",
+        "url": "https://www.youtube.com/watch?v=E06dKKSU35U",
+        "views": 3332946
+      },
+      "runnersUp": [
+        {
+          "food": "Desserts",
+          "views": 1732564
+        }
+      ]
+    },
+    {
+      "day": 342,
+      "date": "2026-10-22",
+      "food": "Glass Noodles",
+      "views": 2683475,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "GLASS NOODLES 🍜 l COLA vs SALT vs BULDAK vs OIL🔥",
+        "channel": "BiteMarket",
+        "url": "https://www.youtube.com/watch?v=o5ff_zcjVZo",
+        "views": 2683475
+      },
+      "runnersUp": [
+        {
+          "food": "Chicken",
+          "views": 2397992
+        }
+      ]
+    },
+    {
+      "day": 343,
+      "date": "2026-10-23",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 2,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 344,
+      "date": "2026-10-24",
+      "food": "Buldak Noodles",
+      "views": 5730710,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "BULDAK vs 5 COUNTRIES' NOODLES 🌎🔥",
+        "channel": "BiteMarket",
+        "url": "https://www.youtube.com/watch?v=npZ0BCV9Gf4",
+        "views": 5730710
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 345,
+      "date": "2026-10-25",
+      "food": "Buldak Noodles",
+      "views": 7569157,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Battling it out for the spicy buldak ramen and dumplings",
+        "channel": "Thesisterz",
+        "url": "https://www.youtube.com/watch?v=3rqdbW7LqHM",
+        "views": 7569157
+      },
+      "runnersUp": [
+        {
+          "food": "Ice Cream",
+          "views": 7500169
+        },
+        {
+          "food": "Chicken",
+          "views": 2817071
+        }
+      ]
+    },
+    {
+      "day": 346,
+      "date": "2026-10-26",
+      "food": "Buldak Noodles",
+      "views": 11403557,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Buldak Noodles vs Movie Intro 🐍🔥",
+        "channel": "BiteFlix",
+        "url": "https://www.youtube.com/watch?v=CMXaSab8xvI",
+        "views": 11403557
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 347,
+      "date": "2026-10-27",
+      "food": "Buldak Noodles",
+      "views": 5728899,
+      "videoCount": 1,
+      "videosThatDay": 5,
+      "topVideo": {
+        "title": "Plastic Noodles + Buldak + Milk: 1% vs 100% Spicy Challenge 🌶️🥛🔥",
+        "channel": "Romi Mukbang",
+        "url": "https://www.youtube.com/watch?v=XWvYNrrwUz0",
+        "views": 5728899
+      },
+      "runnersUp": [
+        {
+          "food": "Spicy Noodles",
+          "views": 5045382
+        },
+        {
+          "food": "Sushi",
+          "views": 2510203
+        }
+      ]
+    },
+    {
+      "day": 348,
+      "date": "2026-10-28",
+      "food": "Fried Chicken",
+      "views": 3042574,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "the pickles make everything taste better #daveshotchicken #friedchicken #crunchy #saucy #mukbang",
+        "channel": "selenaeats2much",
+        "url": "https://www.youtube.com/watch?v=dn0yvvylYAA",
+        "views": 3042574
+      },
+      "runnersUp": [
+        {
+          "food": "Buldak Noodles",
+          "views": 2162678
+        }
+      ]
+    },
+    {
+      "day": 349,
+      "date": "2026-10-29",
+      "food": "Buldak Noodles",
+      "views": 7029319,
+      "videoCount": 2,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Midnight cravings | A huge bowl of Korean spicy noodle with spicy buldak sauce  #mukbang #food",
+        "channel": "Foody Animal ",
+        "url": "https://www.youtube.com/watch?v=aDmC0QI15fA",
+        "views": 5233296
+      },
+      "runnersUp": [
+        {
+          "food": "Sea Grapes",
+          "views": 2006300
+        }
+      ]
+    },
+    {
+      "day": 350,
+      "date": "2026-10-30",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 1,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 351,
+      "date": "2026-10-31",
+      "food": "Buldak Noodles",
+      "views": 6174339,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Buldak Spoon Challenge🔥 #mukbang",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=vxcS6zbKdCU",
+        "views": 6174339
+      },
+      "runnersUp": [
+        {
+          "food": "Noodles",
+          "views": 3697577
+        }
+      ]
+    },
+    {
+      "day": 352,
+      "date": "2026-11-01",
+      "food": "Ice Cream Cake",
+      "views": 1938943,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Bolo de sorvete da HELLO KITTY💗🍦✨ #paravocê #mukbang #icecreamcake",
+        "channel": "YoitsLari",
+        "url": "https://www.youtube.com/watch?v=WIGcGD2KhkM",
+        "views": 1938943
+      },
+      "runnersUp": [
+        {
+          "food": "Onion And Rice",
+          "views": 1633625
+        }
+      ]
+    },
+    {
+      "day": 353,
+      "date": "2026-11-02",
+      "food": "Buldak Noodles",
+      "views": 3259092,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Buldak Bubbles🫧🔥 vs. Movie Intro🔥IB:@BayashiTV_ @Lionfield",
+        "channel": "Which Bite",
+        "url": "https://www.youtube.com/watch?v=m7c3hMp0kq8",
+        "views": 3259092
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 3052686
+        }
+      ]
+    },
+    {
+      "day": 354,
+      "date": "2026-11-03",
+      "food": "Dried Beef",
+      "views": 11403042,
+      "videoCount": 1,
+      "videosThatDay": 3,
+      "topVideo": {
+        "title": "Dried Beef vs Water 💧",
+        "channel": "DoubleBite",
+        "url": "https://www.youtube.com/watch?v=TrBju5UA5cs",
+        "views": 11403042
+      },
+      "runnersUp": [
+        {
+          "food": "Fried Chicken",
+          "views": 1160944
+        }
+      ]
+    },
+    {
+      "day": 355,
+      "date": "2026-11-04",
+      "food": "Green Food",
+      "views": 7560701,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Random Green Food Mukbang #shorts",
+        "channel": "Asian Cloud",
+        "url": "https://www.youtube.com/watch?v=VC_rPqq3QXw",
+        "views": 7560701
+      },
+      "runnersUp": [
+        {
+          "food": "Onion And Rice",
+          "views": 3040307
+        },
+        {
+          "food": "Crab",
+          "views": 1368304
+        }
+      ]
+    },
+    {
+      "day": 356,
+      "date": "2026-11-05",
+      "food": "Kielbasa",
+      "views": 5520444,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Kielbasa Sausage🧀 #challenge #mukbang #funny",
+        "channel": "Stoney Choi",
+        "url": "https://www.youtube.com/watch?v=LcWuI_Iwt9k",
+        "views": 5520444
+      },
+      "runnersUp": [
+        {
+          "food": "Fish Fry",
+          "views": 3290207
+        },
+        {
+          "food": "Buldak Noodles",
+          "views": 2048023
+        }
+      ]
+    },
+    {
+      "day": 357,
+      "date": "2026-11-06",
+      "food": "Imitation Crab",
+      "views": 2803512,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "rock paper scissors or run: IMITATION CRAB edition 🦀 #rockpaperscissors #crablegs #mukbang",
+        "channel": "mia race",
+        "url": "https://www.youtube.com/watch?v=nU1R_sGWNoM",
+        "views": 2803512
+      },
+      "runnersUp": [
+        {
+          "food": "Grimace Shake",
+          "views": 2188931
+        }
+      ]
+    },
+    {
+      "day": 358,
+      "date": "2026-11-07",
+      "food": "Exotic Fruit",
+      "views": 1456194,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Trying Exotic fruits 🍑🍒🍋🍋‍🟩",
+        "channel": "Kiomi",
+        "url": "https://www.youtube.com/watch?v=NBtoRszgIXY",
+        "views": 1456194
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 359,
+      "date": "2026-11-08",
+      "food": null,
+      "views": 0,
+      "videoCount": 0,
+      "videosThatDay": 1,
+      "topVideo": null,
+      "runnersUp": []
+    },
+    {
+      "day": 360,
+      "date": "2026-11-09",
+      "food": "Buldak Noodles",
+      "views": 1492516,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "3 Bros vs Midnight Spicy Cravings! 🌙Spicy Korean Buldak Noodles +  Spicy juicy meat .🍜🥩 #mukbang",
+        "channel": "Foody Animal ",
+        "url": "https://www.youtube.com/watch?v=MDKfffLpsnA",
+        "views": 1492516
+      },
+      "runnersUp": [
+        {
+          "food": "Burrito",
+          "views": 1482917
+        },
+        {
+          "food": "Brisket",
+          "views": 722439
+        }
+      ]
+    },
+    {
+      "day": 361,
+      "date": "2026-11-10",
+      "food": "Samsa",
+      "views": 877656,
+      "videoCount": 1,
+      "videosThatDay": 2,
+      "topVideo": {
+        "title": "Big Somsa #mukbang #viral #rek #shorts #family #youtubeshorts #somsa #asmr #shortvideo",
+        "channel": "muslim.hafiza",
+        "url": "https://www.youtube.com/watch?v=0N1BgfW0EvE",
+        "views": 877656
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 362,
+      "date": "2026-11-11",
+      "food": "Sour Gummies",
+      "views": 2636170,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Eating sour fruit gummies #mukbang #eating #fruit #gummies #sweet #testy #trending #viral #foryou",
+        "channel": "Crushing videos by sethi 😃👠",
+        "url": "https://www.youtube.com/watch?v=jC0M3gddLbQ",
+        "views": 2636170
+      },
+      "runnersUp": [
+        {
+          "food": "Mozzarella Sticks",
+          "views": 2621147
+        },
+        {
+          "food": "Fufu",
+          "views": 1925821
+        }
+      ]
+    },
+    {
+      "day": 363,
+      "date": "2026-11-12",
+      "food": "Butter",
+      "views": 1468542,
+      "videoCount": 1,
+      "videosThatDay": 4,
+      "topVideo": {
+        "title": "Ranking butter Mukbang moments. #usa",
+        "channel": "RankVerse",
+        "url": "https://www.youtube.com/watch?v=YB0fwjHNCI8",
+        "views": 1468542
+      },
+      "runnersUp": [
+        {
+          "food": "Nutella",
+          "views": 1268829
+        },
+        {
+          "food": "Butter Chicken",
+          "views": 820634
+        }
+      ]
+    },
+    {
+      "day": 364,
+      "date": "2026-11-13",
+      "food": "Pizza",
+      "views": 990757,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "Divorced Dad Meals #pizza #chicken #mukbang",
+        "channel": "James Kibs",
+        "url": "https://www.youtube.com/watch?v=rw3LjAsktpE",
+        "views": 990757
+      },
+      "runnersUp": []
+    },
+    {
+      "day": 365,
+      "date": "2026-11-14",
+      "food": "Fried Chicken",
+      "views": 551937,
+      "videoCount": 2,
+      "videosThatDay": 14,
+      "topVideo": {
+        "title": "I have an addiction… #raisingcanes #canes #friedchicken #crunchy #mukbang",
+        "channel": "selenaeats2much",
+        "url": "https://www.youtube.com/watch?v=l26VGfP9WQo",
+        "views": 325427
+      },
+      "runnersUp": [
+        {
+          "food": "Fufu",
+          "views": 467620
+        },
+        {
+          "food": "Chocolate",
+          "views": 410336
+        }
+      ]
+    },
+    {
+      "day": 366,
+      "date": "2026-11-15",
+      "food": "Spicy Noodles",
+      "views": 1077536,
+      "videoCount": 1,
+      "videosThatDay": 7,
+      "topVideo": {
+        "title": "RUMI’S SPICY NOODLES MUKBANG 🍜 #kpopdemonhunters #KPOP #HUNTRIX",
+        "channel": "Big Marvel",
+        "url": "https://www.youtube.com/watch?v=4WX_Q7Ryru4",
+        "views": 1077536
+      },
+      "runnersUp": [
+        {
+          "food": "Jaw Candy",
+          "views": 211561
+        },
+        {
+          "food": "Bengali Buffet",
+          "views": 181577
+        }
+      ]
+    },
+    {
+      "day": 367,
+      "date": "2026-11-16",
+      "food": "KFC Fried Chicken",
+      "views": 321806,
+      "videoCount": 1,
+      "videosThatDay": 1,
+      "topVideo": {
+        "title": "🎲 KFC Mukbang, let the dice decide! 🍔🍗🍟 #asmr #mukbang #food #eating",
+        "channel": "Hong Eats ",
+        "url": "https://www.youtube.com/watch?v=m2isljtSlKc",
+        "views": 321806
+      },
+      "runnersUp": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" role="img" aria-label="A bitten chocolate Pringles block bursting out of a red and yellow chip can">
+<defs><pattern id="cd" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.6" fill="#7A1A12"/></pattern></defs>
+<rect width="300" height="360" fill="#5EC8E5"/>
+<g stroke="#111" stroke-width="4" stroke-linejoin="round">
+<rect x="84" y="150" width="132" height="182" rx="6" fill="#FF48B0" transform="translate(5 4)" stroke="none"/>
+<rect x="84" y="150" width="132" height="182" rx="6" fill="#FF665E"/>
+<rect x="84" y="150" width="132" height="182" rx="6" fill="url(#cd)" opacity=".5" stroke="none"/>
+<path d="M84 196q40-34 66 0t66 0v34H84z" fill="#FFE800"/>
+<rect x="96" y="236" width="108" height="66" fill="#FFF4D6"/>
+</g>
+<path d="M88 318q62 26 124 0" fill="none" stroke="#111" stroke-width="3"/>
+<g fill="#FF665E"><rect x="108" y="250" width="84" height="7"/><rect x="108" y="264" width="62" height="5"/><rect x="108" y="276" width="74" height="5"/><rect x="108" y="288" width="50" height="5"/></g>
+<g stroke="#111" stroke-width="4" stroke-linejoin="round">
+<path d="M96 70h108v100H96z" fill="#5A2E1A"/>
+<path d="M96 70h108v100H96z" fill="url(#cd)" opacity=".35" stroke="none"/>
+<path d="M96 70q8-14 18-6q6-12 16-4q8-12 18-2q10-10 18 0q10-8 16 2q10-6 22 8q-50 20-108 2z" fill="#FF9AC8"/>
+<path d="M84 154l14-10 10 8 12-12 10 10 14-8 8 10 14-12 10 10 12-8 8 12h-112z" fill="#F3E9C6"/>
+<path d="M210 150q40-30 70-80q4 30-20 60q-16 18-50 26z" fill="#F3E9C6"/>
+</g>
+<g fill="#3A1C10"><circle cx="122" cy="110" r="3"/><circle cx="168" cy="126" r="3"/><circle cx="150" cy="98" r="2.5"/><circle cx="186" cy="104" r="2.5"/></g>
+<text x="150" y="350" text-anchor="middle" font-family="Impact,Anton,sans-serif" font-size="20" letter-spacing="1" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#111">CHOCOLATE PRINGLES BLOCK</text>
+</svg>
